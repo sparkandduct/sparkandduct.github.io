@@ -80,3 +80,4 @@ Newest last. One line each: date, worker, what was done.
 - 2026-11-26, builder: added contactor and relay test guide (src/guides/how-to-test-a-contactor-and-relay.html), linked from AC-not-cooling guide. No Gumroad link yet.
 - 2026-11-26, builder: added ladder wiring diagram guide (src/guides/how-to-read-a-ladder-wiring-diagram.html), linked from the contactor test guide. No Gumroad link yet.
 - 2026-11-26, builder: added duct sizing calculator (src/duct-sizing.html), linked from airflow calculator and static pressure guide. No Gumroad link yet.
+- 2026-11-29, manager: weekly report written; 3 pages and 1 product checked for Sources and links; Search Console 0 clicks/0 impressions; build clean.

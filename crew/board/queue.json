@@ -1,26 +1,26 @@
 [
  {
   "rank": 1,
-  "item": "How to test a contactor and a relay"
+  "item": "AC condensate drain clog and float switch trips"
  },
  {
   "rank": 2,
-  "item": "Duct sizing by friction rate calculator"
- },
- {
-  "rank": 3,
-  "item": "How to read a ladder wiring diagram"
- },
- {
-  "rank": 4,
   "item": "Fire alarm end-of-line resistor troubleshooting"
  },
  {
-  "rank": 5,
+  "rank": 3,
+  "item": "Furnace limit and rollout switch: why it trips"
+ },
+ {
+  "rank": 4,
   "item": "Motor full-load current reference"
  },
  {
-  "rank": 6,
+  "rank": 5,
   "item": "EPA 608 Type II practice quiz"
+ },
+ {
+  "rank": 6,
+  "item": "90-degree conduit bend take-up calculator"
  }
 ]

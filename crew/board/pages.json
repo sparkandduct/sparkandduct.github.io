@@ -1,5 +1,23 @@
 [
  {
+  "added": "2026-11-26",
+  "title": "Duct sizing calculator by friction rate",
+  "kind": "Calculator",
+  "url": "https://sparkandduct.github.io/duct-sizing.html"
+ },
+ {
+  "added": "2026-11-26",
+  "title": "How to read a ladder wiring diagram",
+  "kind": "Guide",
+  "url": "https://sparkandduct.github.io/guides/how-to-read-a-ladder-wiring-diagram.html"
+ },
+ {
+  "added": "2026-11-26",
+  "title": "How to test a contactor and relay",
+  "kind": "Guide",
+  "url": "https://sparkandduct.github.io/guides/how-to-test-a-contactor-and-relay.html"
+ },
+ {
   "added": "2026-11-19",
   "title": "How to test a furnace pressure switch",
   "kind": "Guide",
@@ -52,23 +70,5 @@
   "title": "Heat pump blowing cold air: troubleshooting",
   "kind": "Guide",
   "url": "https://sparkandduct.github.io/guides/heat-pump-blowing-cold-air.html"
- },
- {
-  "added": "2026-10-29",
-  "title": "NEC box fill calculator",
-  "kind": "Calculator",
-  "url": "https://sparkandduct.github.io/box-fill.html"
- },
- {
-  "added": "2026-10-29",
-  "title": "Furnace will not ignite: troubleshooting",
-  "kind": "Guide",
-  "url": "https://sparkandduct.github.io/guides/furnace-will-not-ignite.html"
- },
- {
-  "added": "2026-10-24",
-  "title": "Superheat and subcooling calculator",
-  "kind": "Calculator",
-  "url": "https://sparkandduct.github.io/superheat-subcooling.html"
  }
 ]
