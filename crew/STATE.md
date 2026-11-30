@@ -14,15 +14,18 @@ One lever at a time, four weeks apart (see the rules). Newest last.
 
 The Analyst owns this list; the Builder takes the top item and deletes it. Keep about ten items, most valuable first. Alternate calculators with content pages where the value is close.
 
-Search Console (2026-11-23, 28 days) still has no query data (2 clicks, 4 impressions, home page only), so ranking is from cluster gaps and web demand: phone lookups on a job site, with primary sources available.
+Search Console (2026-11-30, 28 days) still has no query data (0 clicks, 1 impression, home page only), so ranking is from cluster gaps and web demand: phone lookups on a job site, with primary sources available. Contactor, ladder diagram and duct sizing were built 2026-11-26 and are off the list.
 
-4. AC condensate drain clog and float switch trips: how to clear and test (cooling cluster; very common call, manuals as sources).
-5. Fire alarm end-of-line resistor and open circuit troubleshooting (extends the ground fault and NAC guides; use panel manuals as sources).
-6. Furnace limit switch and rollout switch: why it trips and how to test (ignition cluster; manuals as sources).
-7. Motor full-load current reference (NEC Table 430.250 values, checked; needs a second source; link from three-phase calculator).
-8. EPA 608 Type II practice quiz (copy the structure of src/quizzes/epa-608-core-practice.html).
-9. 90-degree conduit bend take-up and stub-up calculator (completes the offset calculator cluster; use bender maker take-up values as source).
-10. How to test a blower motor: PSC vs ECM (airflow cluster; links to capacitor and static pressure pages; maker manuals as sources).
+1. AC condensate drain clog and float switch trips: how to clear and test (cooling cluster; very common call, manuals as sources).
+2. How to test a blower motor: PSC vs ECM (airflow cluster; links to capacitor, static pressure and contactor pages; maker manuals as sources).
+3. Furnace limit switch and rollout switch: why it trips and how to test (ignition cluster; pairs with pressure switch guide).
+4. 90-degree conduit bend take-up and stub-up calculator (completes the offset calculator cluster; use bender maker take-up values as source).
+5. Fire alarm end-of-line resistor and open circuit troubleshooting (extends the ground fault and NAC guides; panel manuals as sources).
+6. Motor full-load current reference (NEC Table 430.250 values; needs a second source; links from three-phase calculator).
+7. EPA 608 Type II practice quiz (copy the structure of src/quizzes/epa-608-core-practice.html).
+8. Thermostat low-voltage troubleshooting: no 24 V at R-C, blown fuse, shorted wire (links to no-C-wire, transformer and wire color pages; maker manuals as sources).
+9. Refrigerant leak check and standing vacuum (micron) test how-to (cooling cluster; links to superheat calculator and 608 quiz; EPA and maker install manuals as sources).
+10. Gas furnace manifold pressure and gas valve check (heating cluster; links to ignition and pressure switch guides; furnace manuals as sources).
 
 Dropped: Lennox furnace fault codes (no Lennox manual reachable in four runs; re-add only with a primary source).
 
@@ -81,3 +84,4 @@ Newest last. One line each: date, worker, what was done.
 - 2026-11-26, builder: added ladder wiring diagram guide (src/guides/how-to-read-a-ladder-wiring-diagram.html), linked from the contactor test guide. No Gumroad link yet.
 - 2026-11-26, builder: added duct sizing calculator (src/duct-sizing.html), linked from airflow calculator and static pressure guide. No Gumroad link yet.
 - 2026-11-29, manager: weekly report written; 3 pages and 1 product checked for Sources and links; Search Console 0 clicks/0 impressions; build clean.
+- 2026-11-30, analyst: Search Console still has no query data (0 clicks, 1 impression); queue rewritten (condensate drain, blower motor, limit switch on top; added thermostat 24 V troubleshooting, leak and vacuum test, gas valve). Fire alarm battery durations confirmed by Fire-Lite manual plus secondary sources, but the 20% margin could not be (nfpa.org blocked); pages now call it a common derating. Refreshed how-to-size-a-fire-alarm-battery (answer first, field tip, related links, Sources).

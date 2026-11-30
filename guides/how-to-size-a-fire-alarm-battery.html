@@ -4,17 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>How to size a fire alarm battery | Spark &amp; Duct</title>
-  <meta name="description" content="Step-by-step fire alarm battery calculation with a worked example: standby load, alarm load, the 20 percent margin and picking a battery size.">
+  <meta name="description" content="Fire alarm battery size in amp-hours: (standby amps x 24 h + alarm amps x 5 min) x derating factor, with a worked example and the mistakes that fail submittals.">
   <meta name="google-site-verification" content="9Jjph1wGWZvhDMevVGi-2LlEz4cs-YyuPY2qOKk0BQs">
   <link rel="canonical" href="https://sparkandduct.github.io/guides/how-to-size-a-fire-alarm-battery.html">
   <meta property="og:title" content="How to size a fire alarm battery | Spark &amp; Duct">
-  <meta property="og:description" content="Step-by-step fire alarm battery calculation with a worked example: standby load, alarm load, the 20 percent margin and picking a battery size.">
+  <meta property="og:description" content="Fire alarm battery size in amp-hours: (standby amps x 24 h + alarm amps x 5 min) x derating factor, with a worked example and the mistakes that fail submittals.">
   <meta property="og:url" content="https://sparkandduct.github.io/guides/how-to-size-a-fire-alarm-battery.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Spark &amp; Duct">
   <meta name="theme-color" content="#26303a">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sparkandduct.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://sparkandduct.github.io/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to size a fire alarm battery", "item": "https://sparkandduct.github.io/guides/how-to-size-a-fire-alarm-battery.html"}]}, {"@type": "Article", "headline": "How to size a fire alarm battery", "description": "Step-by-step fire alarm battery calculation with a worked example: standby load, alarm load, the 20 percent margin and picking a battery size.", "mainEntityOfPage": "https://sparkandduct.github.io/guides/how-to-size-a-fire-alarm-battery.html", "publisher": {"@type": "Organization", "name": "Spark & Duct", "url": "https://sparkandduct.github.io/"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sparkandduct.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://sparkandduct.github.io/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to size a fire alarm battery", "item": "https://sparkandduct.github.io/guides/how-to-size-a-fire-alarm-battery.html"}]}, {"@type": "Article", "headline": "How to size a fire alarm battery", "description": "Fire alarm battery size in amp-hours: (standby amps x 24 h + alarm amps x 5 min) x derating factor, with a worked example and the mistakes that fail submittals.", "mainEntityOfPage": "https://sparkandduct.github.io/guides/how-to-size-a-fire-alarm-battery.html", "publisher": {"@type": "Organization", "name": "Spark & Duct", "url": "https://sparkandduct.github.io/"}}]}</script>
   <link rel="stylesheet" href="/style.css?v=a86dca38">
 </head>
 <body>
@@ -36,7 +36,7 @@
     <p class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a></p>
     <article class="prose">
       <h1>How to size a fire alarm battery</h1>
-      <p class="lede">The calculation every fire alarm submittal needs, worked through by hand.</p>
+      <p class="lede">Required amp-hours = (standby amps &times; 24 h + alarm amps &times; 5 min) &times; a derating factor, usually 1.2. Worked through by hand below.</p>
 
       <div class="callout"><p>Want the answer without the arithmetic? Use the <a href="/battery.html">fire alarm battery calculator</a>.</p></div>
 
@@ -67,8 +67,8 @@
       <p><code>Ah = standby amps &times; standby hours + alarm amps &times; alarm hours</code></p>
       <p>Five minutes is 5 &divide; 60 = 0.083 hours.</p>
 
-      <h2>Step 4: Add the margin</h2>
-      <p>Multiply by 1.2. NFPA 72 requires the calculated capacity to include a 20% safety margin, which covers battery aging.</p>
+      <h2>Step 4: Apply the derating factor</h2>
+      <p>Multiply by a derating factor to allow for battery aging. Panel manuals commonly use 1.2 (20%). Some sources give 1.25 for newer NFPA 72 editions, so use the factor in your panel's installation manual or the one your authority having jurisdiction requires, and the example below uses 1.2.</p>
 
       <h2>Step 5: Pick the next size up</h2>
       <p>Choose the next standard battery at or above the result, then confirm that the panel's charger is listed to charge a battery that large and that it fits in the cabinet.</p>
@@ -89,9 +89,12 @@
         <li>Standby: 0.126 A &times; 24 h = 3.02 Ah</li>
         <li>Alarm: 1.24 A &times; 0.083 h = 0.10 Ah</li>
         <li>Total: 3.13 Ah</li>
-        <li>With margin: 3.13 &times; 1.2 = 3.75 Ah</li>
+        <li>With 1.2 factor: 3.13 &times; 1.2 = 3.75 Ah</li>
       </ul>
       <p>The next standard size is 4.5 Ah, although most installers would fit the common 7 Ah pair. The currents here are examples; use the data sheet values for the equipment you are installing.</p>
+
+      <h2>Field tip</h2>
+      <p>Most of the load in the alarm column is notification appliances, and their current changes with the candela setting. Resize the battery whenever someone changes a strobe setting after the first submittal.</p>
 
       <h2>Common mistakes</h2>
       <ul>
@@ -100,6 +103,20 @@
         <li><strong>Doubling the amp-hours for two batteries.</strong> Two 12 V batteries in series make 24 V at the amp-hour rating of one.</li>
         <li><strong>Ignoring the local requirement.</strong> Some jurisdictions and some system types need more standby time. Ask before you submit.</li>
       </ul>
+
+      <h2>Related pages</h2>
+      <ul>
+        <li><a href="/battery.html">Fire alarm battery calculator</a>, which does the arithmetic above.</li>
+        <li><a href="/guides/nac-voltage-drop.html">NAC voltage drop</a>, the other calculation on the same notification circuits.</li>
+        <li><a href="/guides/fire-alarm-ground-fault.html">Fire alarm ground fault troubleshooting</a>, for a panel that shows a trouble on battery power.</li>
+      </ul>
+
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.manualslib.com/manual/461631/Fire-Lite-Ms-2.html?page=49">Fire-Lite MS-2 manual, Calculating the Battery Size (ManualsLib)</a>: 24 hours standby plus 5 minutes alarm, and the derating multiplier.</li>
+        <li>NFPA 72 secondary power requirements (24 hours standby, 5 minutes alarm, 15 minutes for emergency voice systems), as described by several fire protection firms. The NFPA text itself was not reachable when this page was last checked, so confirm the figures and the derating factor against the edition your jurisdiction has adopted.</li>
+      </ul>
+      <p>Last checked: November 2026.</p>
     </article>
     <h2 class="section">More guides</h2>
     <ul class="tools">
