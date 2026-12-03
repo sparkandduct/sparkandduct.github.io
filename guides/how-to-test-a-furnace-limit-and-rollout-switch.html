@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Furnace limit switch and rollout switch: why they trip and how to test them | Spark &amp; Duct</title>
+  <meta name="description" content="How to tell a primary limit, auxiliary limit and flame rollout switch apart, test each with an ohmmeter, reset it once, and find the cause. Based on a Goodman 90% furnace service manual, with a causes table.">
+  <meta name="google-site-verification" content="9Jjph1wGWZvhDMevVGi-2LlEz4cs-YyuPY2qOKk0BQs">
+  <link rel="canonical" href="https://sparkandduct.github.io/guides/how-to-test-a-furnace-limit-and-rollout-switch.html">
+  <meta property="og:title" content="Furnace limit switch and rollout switch: why they trip and how to test them | Spark &amp; Duct">
+  <meta property="og:description" content="How to tell a primary limit, auxiliary limit and flame rollout switch apart, test each with an ohmmeter, reset it once, and find the cause. Based on a Goodman 90% furnace service manual, with a causes table.">
+  <meta property="og:url" content="https://sparkandduct.github.io/guides/how-to-test-a-furnace-limit-and-rollout-switch.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Spark &amp; Duct">
+  <meta name="theme-color" content="#26303a">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sparkandduct.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://sparkandduct.github.io/guides/"}, {"@type": "ListItem", "position": 3, "name": "Furnace limit switch and rollout switch: why they trip and how to test them", "item": "https://sparkandduct.github.io/guides/how-to-test-a-furnace-limit-and-rollout-switch.html"}]}, {"@type": "Article", "headline": "Furnace limit switch and rollout switch: why they trip and how to test them", "description": "How to tell a primary limit, auxiliary limit and flame rollout switch apart, test each with an ohmmeter, reset it once, and find the cause. Based on a Goodman 90% furnace service manual, with a causes table.", "mainEntityOfPage": "https://sparkandduct.github.io/guides/how-to-test-a-furnace-limit-and-rollout-switch.html", "publisher": {"@type": "Organization", "name": "Spark & Duct", "url": "https://sparkandduct.github.io/"}}]}</script>
+  <link rel="stylesheet" href="/style.css?v=a86dca38">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#f0b400"/><path d="M18.5 4 8 18h6.5L13 28l11-15h-7z" fill="#26303a"/></svg><span>Spark <span class="amp">&amp;</span> Duct</span></a>
+      <nav>
+        <a href="/">Tools</a>
+        <a href="/guides/" aria-current="page">Guides</a>
+        <a href="/fault-codes/">Codes</a>
+        <a href="/reference/">Reference</a>
+        <a href="/quizzes/">Quizzes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <p class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a></p>
+    <article class="prose">
+      <h1>Furnace limit switch and rollout switch: why they trip and how to test them</h1>
+      <p class="lede">All three switches are normally closed, so a good one reads continuous on an ohmmeter when it is cool and not tripped. Cut power, pull the wires, and read across the terminals. Open after a reset means replace it. A switch that tests good and keeps opening is telling you about airflow or combustion, so fix that and do not swap or bypass the switch.</p>
+
+      <div class="callout"><p>Never jumper out or bypass a limit or rollout switch. They are the last protection against an overheated or burning furnace. Cut power and let the furnace cool before you test. Rollout switches sit in the burner compartment, so do not run the furnace with the door off and your hands inside.</p></div>
+
+      <h2>The three switches and what each one guards</h2>
+      <p>Descriptions follow a Goodman service manual for its 90% and 95% furnaces. Other makers differ in location and in whether a switch resets itself, so check your own manual.</p>
+      <table class="data">
+        <thead><tr><th>Switch</th><th>Where, reset, and what opens it</th></tr></thead>
+        <tbody>
+          <tr><td>Primary limit</td><td>Partition panel. Automatic reset. Too little air across the heat exchanger.</td></tr>
+          <tr><td>Auxiliary limit</td><td>On or near the blower housing. Manual reset. Blower failure, or power lost while firing.</td></tr>
+          <tr><td>Rollout</td><td>Burner and manifold bracket. Manual reset. Flame not drawn into the heat exchanger.</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Step 1: Work out which one opened</h2>
+      <ol>
+        <li>Note what the furnace did. On the Goodman GMVM97, an open primary, auxiliary or rollout limit shuts the burner off and runs the circulator and inducer blowers until the limit closes. A manual-reset switch does not close on its own, so the blower keeps running.</li>
+        <li>Read the board's LED or display code if it has one. Goodman shows an open limit as code EE3 on this model family, and other makers use their own codes. See <a href="/fault-codes/goodman-furnace-codes.html">Goodman furnace fault codes</a>.</li>
+        <li>With the power off, look for a red reset button on the switch. That marks a manual-reset switch.</li>
+      </ol>
+
+      <div class="ad-slot" data-slot="in content"></div>
+
+      <h2>Step 2: Test the switch</h2>
+      <ol>
+        <li>Open the disconnect. Remove the burner compartment door.</li>
+        <li>For a manual-reset switch, press the button once. If it clicks, it was open.</li>
+        <li>Pull the wires off the switch.</li>
+        <li>Set the meter to ohms and read across the two terminals. It should read near 0 &ohm; (continuous). Goodman says the primary limit reads continuous unless the heat exchanger is above the limit setting, and to test the auxiliary limit only at room temperature.</li>
+        <li>OL after a reset, or on a cool primary limit, means replace the switch. Goodman says a rollout switch that will not close after being reset must be replaced.</li>
+      </ol>
+      <p>Reset a manual switch once. Goodman warns that the auxiliary limit should be reset only once, and that if it opens a second time a qualified servicer must find out why before it is reset again. Lennox says the same about repeat rollout trips: more than one is a technician's job, not a reset button.</p>
+
+      <h2>Step 3: Find the cause</h2>
+      <table class="data">
+        <thead><tr><th>Switch that opened</th><th>Check</th></tr></thead>
+        <tbody>
+          <tr><td>Primary limit</td><td>Dirty filter, closed registers, dirty blower wheel or coil, wrong blower speed. Measure <a href="/guides/furnace-temperature-rise.html">temperature rise</a> and <a href="/guides/how-to-measure-total-external-static-pressure.html">static pressure</a>, and test the <a href="/guides/how-to-test-a-blower-motor.html">blower motor</a>.</td></tr>
+          <tr><td>Auxiliary limit</td><td>Dead or slow blower, a power interruption while firing, a blocked blower housing.</td></tr>
+          <tr><td>Rollout</td><td>Flame impingement, orifice plate out of position, burners with excess cross-over slot, overfiring, wrong orifices, wrong gas pressure, air leaking around or through the heat exchanger. Lennox adds soot on burner ports (as little as 1/16 in.), a blocked flue or vent, and a failing inducer.</td></tr>
+        </tbody>
+      </table>
+      <p>Rollout is the serious one. ACHR News describes a furnace whose flame looked normal at startup and rolled out only after the circulating blower came on, because the blower pressure pushed it out through holes in a cracked heat exchanger. Watch the flame through the sight glass if the furnace has one, at startup and again after the blower starts. A cracked heat exchanger means the furnace comes out of service. For the vent and pressure switch side, see <a href="/guides/how-to-test-a-furnace-pressure-switch.html">how to test a furnace pressure switch</a> and <a href="/guides/furnace-will-not-ignite.html">furnace will not ignite</a>.</p>
+
+      <h2>Replacing a switch</h2>
+      <ul>
+        <li>Use the part number for the model. The temperature setting is part of the part, and Goodman points to the primary limit charts in its technical manual for part number, setting and color code.</li>
+        <li>Replace a manual-reset switch with a manual-reset one and an automatic-reset with an automatic. Do not mix them.</li>
+        <li>After the swap, run a full heating cycle and confirm the burner stays lit and the blower starts and stops normally.</li>
+      </ul>
+
+      <h2>Worked example</h2>
+      <p>A furnace lights, runs a few minutes and goes out, and the blower keeps running. The board shows an open limit. With the power off the primary limit reads 0.3 &ohm; cool, so the switch is good. The filter is packed. A new filter and one more heat cycle hold the burner on to the end of the call. If the primary limit had read OL cool, it would be replaced. If instead a rollout switch had to be reset and opened again on the next call, that points to combustion or the heat exchanger and not to the switch. The readings in this example are made up.</p>
+
+      <p>Related: <a href="/guides/furnace-temperature-rise.html">furnace temperature rise</a>, <a href="/guides/how-to-test-a-furnace-pressure-switch.html">how to test a furnace pressure switch</a>, <a href="/guides/furnace-will-not-ignite.html">furnace will not ignite</a>, <a href="/fault-codes/goodman-furnace-codes.html">Goodman furnace fault codes</a> and <a href="/fault-codes/carrier-furnace-codes.html">Carrier furnace fault codes</a>.</p>
+
+      <section class="card">
+        <h2>Sources</h2>
+        <ul>
+          <li><a href="https://cdn.shopify.com/s/files/1/0785/1494/6352/files/GMVM97_GCVM97_service_manual.pdf">Goodman GMVM97 and GCVM97 service manual (sections S-300 to S-302)</a>: switch locations, reset types, continuity tests, reset-once warning, rollout causes.</li>
+          <li><a href="https://www.lennox.com/residential/lennox-life/consumer/flame-rollout-switch">Lennox: flame rollout switch</a>: causes, repeat trips, no bypassing.</li>
+          <li><a href="https://www.achrnews.com/articles/109172-btu-buddy-69-flame-roll-out-on-gas">ACHR News: flame rollout on a gas furnace</a>: rollout after the blower starts, cracked heat exchanger.</li>
+        </ul>
+        <p>Last checked: December 2026</p>
+      </section>
+    </article>
+    <h2 class="section">More guides</h2>
+    <ul class="tools">
+  <li><a href="/guides/how-to-size-a-fire-alarm-battery.html"><strong>How to size a fire alarm battery</strong><span>The standby and alarm calculation, step by step, with a worked example.</span></a></li>
+  <li><a href="/guides/nac-voltage-drop.html"><strong>How to calculate voltage drop on a NAC circuit</strong><span>Why NAC circuits start at 20.4 V, the lump-sum method and a worked example.</span></a></li>
+  <li><a href="/guides/conduit-fill-explained.html"><strong>Conduit fill explained</strong><span>The 53, 31 and 40 percent rules, hand calculation and how cables are counted.</span></a></li>
+  <li><a href="/guides/furnace-temperature-rise.html"><strong>How to measure furnace temperature rise</strong><span>Measuring rise, reading the nameplate range and turning it into CFM.</span></a></li>
+</ul>
+    <div class="ad-slot" data-slot="end of page"></div>
+  </main>
+
+  <footer class="site">
+    <div class="inner">
+      <div class="about">
+        <h2>Spark &amp; Duct</h2>
+        <p>Calculators and reference for low voltage, electrical and HVAC work. Every tool shows its formula; every fact is checked against the manufacturer, the code or the state board.</p>
+        <p>For estimating and study only. Check everything against the current code, the manufacturer's data and the authority having jurisdiction before you build or repair.</p>
+      </div>
+      <div>
+        <h2>Sections</h2>
+        <ul>
+          <li><a href="/">Tools</a></li>
+          <li><a href="/guides/">Guides</a></li>
+          <li><a href="/fault-codes/">Codes</a></li>
+          <li><a href="/reference/">Reference</a></li>
+          <li><a href="/quizzes/">Quizzes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Site</h2>
+        <ul>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html">Contact and corrections</a></li>
+          <li><a href="/privacy.html">Privacy</a></li>
+        </ul>
+      </div>
+      <p class="legal"><span>&copy; 2026 Spark &amp; Duct</span><span>No accounts, no tracking. Calculations run in your browser.</span></p>
+    </div>
+  </footer>
+  <script src="/js/site.js?v=615090e5"></script>
+</body>
+</html>
