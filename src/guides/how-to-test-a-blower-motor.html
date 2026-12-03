@@ -1,0 +1,83 @@
+<!--
+title: How to test a blower motor: PSC and ECM
+description: Test a furnace or air handler blower motor. PSC motors: capacitor, winding resistance and bearings. ECM motors (Genteq): line voltage at the 5-pin plug, then motor module resistance and ground checks before you replace the control module.
+section: guides
+group: how-to
+order: 11
+summary: PSC winding and capacitor checks, and Genteq ECM voltage, winding and ground checks, with pass limits.
+-->
+    <article class="prose">
+      <h1>How to test a blower motor: PSC and ECM</h1>
+      <p class="lede">Check power and the control call first. On a PSC motor, test the run capacitor, then read winding resistance and spin the shaft. On an ECM, check line voltage at the 5-pin plug, then test the motor module with the control module off: each lead to the end shield above 100k &ohm;, and lead to lead below 20 &ohm; and equal within 10%.</p>
+
+      <div class="callout"><p>ECM motors hold a charge. Genteq says to cut power to the equipment and wait at least 5 minutes before opening the motor or unplugging the 3-pin motor connector. Disconnect power before you pull or plug any connector.</p></div>
+
+      <h2>Which motor is it?</h2>
+      <ul>
+        <li><strong>PSC (permanent split capacitor):</strong> a round motor with a run capacitor on or near it. It has several colored leads for speeds and runs at a set speed for each tap.</li>
+        <li><strong>ECM (electronically commutated):</strong> a motor with an electronics module bolted to the back. It has a 5-pin plug for line power and a 16-pin or 4-pin harness from the control board. It has no external run capacitor.</li>
+      </ul>
+
+      <h2>Step 1: Power and call, for both types</h2>
+      <ol>
+        <li>Confirm the thermostat is calling and that 24 V reaches the right terminals on the control board.</li>
+        <li>Confirm line voltage reaches the motor or its plug. Check the breaker, the door switch and the board's fan relay output.</li>
+        <li>For a motor that runs but short cycles or trips the limit, check the filter, the blower wheel, the coil and the <a href="/guides/how-to-measure-total-external-static-pressure.html">external static pressure</a> before blaming the motor.</li>
+      </ol>
+
+      <h2>Testing a PSC motor</h2>
+      <ol>
+        <li><strong>Bearings.</strong> With power off, spin the wheel by hand. It should turn freely. ACHR News says about 1/8 in. of side-to-side shaft movement is normal and any up-and-down movement means replace the motor.</li>
+        <li><strong>Capacitor.</strong> Discharge it, pull it and read microfarads. It should be within &plusmn;10% of the value on the can. Two sources agree on 10%. A bad capacitor is the usual reason a good PSC motor will not start. See <a href="/guides/how-to-test-a-run-capacitor.html">how to test a run capacitor</a>.</li>
+        <li><strong>Windings.</strong> Pull the motor leads off the board and the capacitor. On a 120 V multi-speed motor, read ohms from the common lead (white on many motors) to each speed lead. The higher the resistance, the lower the speed. A reading of 0 &ohm; means a shorted winding, and OL means an open winding. Either one means replace the motor.</li>
+        <li><strong>Ground.</strong> Read from each lead to the bare metal of the motor case. A good winding is isolated from the case, so the meter should read OL on an ordinary meter. No maker limit was found for PSC blower motors, so a megohmmeter number is not given here.</li>
+      </ol>
+      <table class="data">
+        <thead><tr><th>PSC result</th><th>Meaning</th></tr></thead>
+        <tbody>
+          <tr><td>Bad capacitor only</td><td>Replace the capacitor and retest.</td></tr>
+          <tr><td>Winding 0 or OL</td><td>Replace the motor.</td></tr>
+          <tr><td>Lead reads to case</td><td>Grounded. Replace the motor.</td></tr>
+          <tr><td>Rough or loose shaft</td><td>Bearing. Replace the motor.</td></tr>
+          <tr><td>All good, no run</td><td>Power or call missing. Redo step 1.</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Testing a Genteq ECM</h2>
+      <p>The steps below are from the Genteq ECM service guide for its 2.0, 2.3, 2.5, Eon and 3.0 motors. X13 constant torque motors use the same resistance limits in HVAC School's write-up. The maker of your unit may differ, so check the equipment's own service manual for the board side.</p>
+      <ol>
+        <li><strong>Line voltage and ground at the 5-pin plug.</strong> These motors are dual voltage. On 120 V systems there is a jumper between plug terminals 1 and 2. On 240 V systems the jumper must be removed. A motor run at 240 V with the jumper in place is permanently damaged. Input within &plusmn;10% of nominal 120 or 240 V is acceptable.</li>
+        <li><strong>Delays and airflow settings.</strong> Wait for programmed delays to time out and check the airflow settings against the maker's charts. The motor may take a while to stop at the end of a cycle.</li>
+        <li><strong>The control signal.</strong> Genteq's tool for this is the TECInspect. If the motor runs from it, both modules are good. Disconnect power, pull the communication harness at both ends and check continuity on each wire. Replace the harness if any wire fails. On a 2.5 motor the guide says the communication cannot be tested with it, and the equipment maker's service manual applies.</li>
+        <li><strong>If the motor does not run from the tester,</strong> confirm line voltage again, then test the motor module before replacing anything. A new control module on a failed motor will not work and may be damaged.</li>
+      </ol>
+
+      <h2>Motor module tests (power off)</h2>
+      <p>Cut power, wait 5 minutes, remove the control module (two hex bolts) and unplug the 3-pin connector to the motor. Then:</p>
+      <table class="data">
+        <thead><tr><th>Test</th><th>Pass</th></tr></thead>
+        <tbody>
+          <tr><td>Each lead to bare end shield</td><td>Above 100k &ohm;</td></tr>
+          <tr><td>Lead to lead (1-2, 1-3, 2-3)</td><td>Under 20 &ohm;, equal within 10%</td></tr>
+          <tr><td>Shaft turned by hand</td><td>Spins freely</td></tr>
+        </tbody>
+      </table>
+      <p>Use the highest ohms range for the end shield test and the lowest for lead to lead. The rotor is a permanent magnet, so an indexing feel as you turn the shaft is normal. If the motor passes all three tests, replace the control module. If it fails any one, replace the motor and the control module together. Use the exact replacement part for the model; the wrong module or motor can damage the motor.</p>
+
+      <h2>Worked example</h2>
+      <p>A furnace blower does not start and the PSC capacitor reads 4.1 &micro;F on a 5 &micro;F can. 10% of 5 is 0.5, so the good window is 4.5 to 5.5 &micro;F. It is out. A new capacitor fixes it.</p>
+      <p>On an ECM the phase to phase readings are 8.2, 8.5 and 7.9 &ohm;. The average is 8.2, and plus or minus 10% is 7.4 to 9.0 &ohm;. All three are in range and under 20 &ohm;. A second motor reads 8.2, 8.5 and 11.4 &ohm;. The average is 9.4, so the window is 8.4 to 10.3, and 11.4 is out. That motor fails. The numbers are made up for illustration.</p>
+
+      <p>Related: <a href="/guides/how-to-test-a-run-capacitor.html">how to test a run capacitor</a>, <a href="/guides/how-to-measure-total-external-static-pressure.html">how to measure total external static pressure</a>, <a href="/guides/furnace-temperature-rise.html">furnace temperature rise</a> and <a href="/guides/how-to-test-a-contactor-and-relay.html">how to test a contactor and a relay</a>.</p>
+
+      <section class="card">
+        <h2>Sources</h2>
+        <ul>
+          <li><a href="https://cdn.hackaday.io/files/1668027136456768/ECM%20Service%20Guide.pdf">Genteq ECM service guide (G9971, 2014), as hosted on hackaday.io</a>: 5-minute wait, 5-pin voltage and jumper, motor module tests, replacement rules.</li>
+          <li><a href="https://hvacrschool.com/diagnosing-ecm-x13-motors">HVAC School: diagnosing ECM and X13 motors</a>: phase to phase under 20 &ohm;, ground at least 100k &ohm;, permanent magnet indexing.</li>
+          <li><a href="https://www.achrnews.com/articles/154849-troubleshooting-psc-fan-motors">ACHR News: troubleshooting PSC fan motors</a>: bearings, capacitor, windings.</li>
+          <li><a href="https://www.contractingbusiness.com/service/article/20866726/service-clinic-why-and-how-to-test-hvac-blower-motors">Contracting Business: why and how to test HVAC blower motors</a>: common-to-lead winding readings, capacitor within 10%.</li>
+        </ul>
+        <p>Last checked: December 2026</p>
+      </section>
+    </article>

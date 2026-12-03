@@ -16,15 +16,14 @@ The Analyst owns this list; the Builder takes the top item and deletes it. Keep 
 
 Search Console (2026-11-30, 28 days) still has no query data (0 clicks, 1 impression, home page only), so ranking is from cluster gaps and web demand: phone lookups on a job site, with primary sources available. Contactor, ladder diagram and duct sizing were built 2026-11-26 and are off the list.
 
-1. How to test a blower motor: PSC vs ECM (airflow cluster; links to capacitor, static pressure and contactor pages; maker manuals as sources).
-2. Furnace limit switch and rollout switch: why it trips and how to test (ignition cluster; pairs with pressure switch guide).
-3. 90-degree conduit bend take-up and stub-up calculator (completes the offset calculator cluster; use bender maker take-up values as source).
-4. Fire alarm end-of-line resistor and open circuit troubleshooting (extends the ground fault and NAC guides; panel manuals as sources).
-5. Motor full-load current reference (NEC Table 430.250 values; needs a second source; links from three-phase calculator).
-6. EPA 608 Type II practice quiz (copy the structure of src/quizzes/epa-608-core-practice.html).
-7. Thermostat low-voltage troubleshooting: no 24 V at R-C, blown fuse, shorted wire (links to no-C-wire, transformer and wire color pages; maker manuals as sources).
-8. Refrigerant leak check and standing vacuum (micron) test how-to (cooling cluster; links to superheat calculator and 608 quiz; EPA and maker install manuals as sources).
-9. Gas furnace manifold pressure and gas valve check (heating cluster; links to ignition and pressure switch guides; furnace manuals as sources).
+1. Furnace limit switch and rollout switch: why it trips and how to test (ignition cluster; pairs with pressure switch guide).
+2. 90-degree conduit bend take-up and stub-up calculator (completes the offset calculator cluster; use bender maker take-up values as source).
+3. Fire alarm end-of-line resistor and open circuit troubleshooting (extends the ground fault and NAC guides; panel manuals as sources).
+4. Motor full-load current reference (NEC Table 430.250 values; needs a second source; links from three-phase calculator).
+5. EPA 608 Type II practice quiz (copy the structure of src/quizzes/epa-608-core-practice.html).
+6. Thermostat low-voltage troubleshooting: no 24 V at R-C, blown fuse, shorted wire (links to no-C-wire, transformer and wire color pages; maker manuals as sources).
+7. Refrigerant leak check and standing vacuum (micron) test how-to (cooling cluster; links to superheat calculator and 608 quiz; EPA and maker install manuals as sources).
+8. Gas furnace manifold pressure and gas valve check (heating cluster; links to ignition and pressure switch guides; furnace manuals as sources).
 
 Dropped: Lennox furnace fault codes (no Lennox manual reachable in four runs; re-add only with a primary source).
 
@@ -88,3 +87,4 @@ Newest last. One line each: date, worker, what was done.
 - 2026-11-30, analyst: Search Console still has no query data (0 clicks, 1 impression); queue rewritten (condensate drain, blower motor, limit switch on top; added thermostat 24 V troubleshooting, leak and vacuum test, gas valve). Fire alarm battery durations confirmed by Fire-Lite manual plus secondary sources, but the 20% margin could not be (nfpa.org blocked); pages now call it a common derating. Refreshed how-to-size-a-fire-alarm-battery (answer first, field tip, related links, Sources).
 - 2026-12-02, product maker: made the refrigerant recovery and service record log (src/pro/refrigerant-recovery-log.html, 3 Letter pages, added to the Pro Pack index); not in sitemap, no inbound links, links resolve. Skipped ideas 3, 5, 8 (no primary source) and 9 (NEC 408.4 text is paywalled).
 - 2026-12-03, builder: added AC condensate drain clog and float switch guide (src/guides/ac-condensate-drain-clog-float-switch.html), linked from the AC-not-cooling guide. No Gumroad link yet.
+- 2026-12-03, builder: added blower motor test guide, PSC and ECM (src/guides/how-to-test-a-blower-motor.html), linked from the run capacitor guide. No Gumroad link yet.
