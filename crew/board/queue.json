@@ -1,7 +1,7 @@
 [
  {
   "rank": 1,
-  "item": "AC condensate drain clog and float switch trips"
+  "item": "90-degree conduit bend take-up calculator"
  },
  {
   "rank": 2,
@@ -9,18 +9,18 @@
  },
  {
   "rank": 3,
-  "item": "Furnace limit and rollout switch: why it trips"
- },
- {
-  "rank": 4,
   "item": "Motor full-load current reference"
  },
  {
-  "rank": 5,
+  "rank": 4,
   "item": "EPA 608 Type II practice quiz"
  },
  {
+  "rank": 5,
+  "item": "Thermostat low-voltage troubleshooting"
+ },
+ {
   "rank": 6,
-  "item": "90-degree conduit bend take-up calculator"
+  "item": "Refrigerant leak check and micron vacuum test"
  }
 ]

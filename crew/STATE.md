@@ -88,3 +88,4 @@ Newest last. One line each: date, worker, what was done.
 - 2026-12-03, builder: added AC condensate drain clog and float switch guide (src/guides/ac-condensate-drain-clog-float-switch.html), linked from the AC-not-cooling guide. No Gumroad link yet.
 - 2026-12-03, builder: added blower motor test guide, PSC and ECM (src/guides/how-to-test-a-blower-motor.html), linked from the run capacitor guide. No Gumroad link yet.
 - 2026-12-03, builder: added furnace limit and rollout switch guide (src/guides/how-to-test-a-furnace-limit-and-rollout-switch.html), linked from the pressure switch guide. No Gumroad link yet.
+- 2026-12-06, manager: weekly report written; 3 pages and 1 product checked for Sources and links; Search Console 0 clicks/0 impressions; build clean.

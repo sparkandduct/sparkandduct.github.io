@@ -1,5 +1,23 @@
 [
  {
+  "added": "2026-12-03",
+  "title": "How to test a furnace limit and rollout switch",
+  "kind": "Guide",
+  "url": "https://sparkandduct.github.io/guides/how-to-test-a-furnace-limit-and-rollout-switch.html"
+ },
+ {
+  "added": "2026-12-03",
+  "title": "How to test a blower motor, PSC and ECM",
+  "kind": "Guide",
+  "url": "https://sparkandduct.github.io/guides/how-to-test-a-blower-motor.html"
+ },
+ {
+  "added": "2026-12-03",
+  "title": "AC condensate drain clog and float switch",
+  "kind": "Guide",
+  "url": "https://sparkandduct.github.io/guides/ac-condensate-drain-clog-float-switch.html"
+ },
+ {
   "added": "2026-11-26",
   "title": "Duct sizing calculator by friction rate",
   "kind": "Calculator",
@@ -52,23 +70,5 @@
   "title": "How to test a run capacitor",
   "kind": "Guide",
   "url": "https://sparkandduct.github.io/guides/how-to-test-a-run-capacitor.html"
- },
- {
-  "added": "2026-11-05",
-  "title": "Three-phase power calculator",
-  "kind": "Calculator",
-  "url": "https://sparkandduct.github.io/three-phase-power.html"
- },
- {
-  "added": "2026-11-05",
-  "title": "R-410A, R-32 and R-454B pressure temperature chart",
-  "kind": "Reference",
-  "url": "https://sparkandduct.github.io/reference/refrigerant-pressure-temperature-chart.html"
- },
- {
-  "added": "2026-10-29",
-  "title": "Heat pump blowing cold air: troubleshooting",
-  "kind": "Guide",
-  "url": "https://sparkandduct.github.io/guides/heat-pump-blowing-cold-air.html"
  }
 ]
