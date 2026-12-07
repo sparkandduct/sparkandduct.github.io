@@ -14,15 +14,18 @@ One lever at a time, four weeks apart (see the rules). Newest last.
 
 The Analyst owns this list; the Builder takes the top item and deletes it. Keep about ten items, most valuable first. Alternate calculators with content pages where the value is close.
 
-Search Console (2026-11-30, 28 days) still has no query data (0 clicks, 1 impression, home page only), so ranking is from cluster gaps and web demand: phone lookups on a job site, with primary sources available. Contactor, ladder diagram and duct sizing were built 2026-11-26 and are off the list.
+Search Console (2026-12-07, 28 days) still has no query data (0 clicks, 1 impression, home page only), so ranking is from cluster gaps and web demand: phone lookups on a job site, with primary sources available. Condensate drain, blower motor and limit switch were built 2026-12-03 and are off the list.
 
-1. 90-degree conduit bend take-up and stub-up calculator (completes the offset calculator cluster; use bender maker take-up values as source).
-2. Fire alarm end-of-line resistor and open circuit troubleshooting (extends the ground fault and NAC guides; panel manuals as sources).
-3. Motor full-load current reference (NEC Table 430.250 values; needs a second source; links from three-phase calculator).
-4. EPA 608 Type II practice quiz (copy the structure of src/quizzes/epa-608-core-practice.html).
-5. Thermostat low-voltage troubleshooting: no 24 V at R-C, blown fuse, shorted wire (links to no-C-wire, transformer and wire color pages; maker manuals as sources).
-6. Refrigerant leak check and standing vacuum (micron) test how-to (cooling cluster; links to superheat calculator and 608 quiz; EPA and maker install manuals as sources).
-7. Gas furnace manifold pressure and gas valve check (heating cluster; links to ignition and pressure switch guides; furnace manuals as sources).
+1. Thermostat low-voltage troubleshooting: no 24 V at R-C, blown fuse, shorted wire (links to no-C-wire, transformer and wire color pages; maker manuals as sources). Moved up: most searched thermostat symptom, and the cluster has no troubleshooting page.
+2. 90-degree conduit bend take-up and stub-up calculator (completes the offset calculator cluster; use bender maker take-up values as source; the offset page now links the conduit pages, add the link back).
+3. Gas furnace manifold pressure and gas valve check (heating cluster; links to ignition, pressure switch and limit switch guides; furnace manuals as sources).
+4. Refrigerant leak check and standing vacuum (micron) test how-to (cooling cluster; links to superheat calculator and 608 quiz; EPA and maker install manuals as sources).
+5. Fire alarm end-of-line resistor and open circuit troubleshooting (extends the ground fault and NAC guides; panel manuals as sources).
+6. Furnace inducer motor and hot surface igniter test (fills the gap between the ignition guide and the pressure switch guide; furnace manuals as sources; skip if it only repeats the ignition guide).
+7. EPA 608 Type II practice quiz (copy the structure of src/quizzes/epa-608-core-practice.html; 40 CFR 82 as source).
+8. Motor full-load current reference (NEC Table 430.250 values; needs a second source; links from three-phase calculator).
+9. Heat pump reversing valve test (extends the heat pump cold air guide; maker manuals as sources).
+10. Low voltage cable types and ratings: CM, CL2, plenum and riser (cluster with PoE and T568 pages; cable maker datasheets and NEC article 725/800 wording from a primary source).
 
 Dropped: Lennox furnace fault codes (no Lennox manual reachable in four runs; re-add only with a primary source).
 
@@ -89,3 +92,4 @@ Newest last. One line each: date, worker, what was done.
 - 2026-12-03, builder: added blower motor test guide, PSC and ECM (src/guides/how-to-test-a-blower-motor.html), linked from the run capacitor guide. No Gumroad link yet.
 - 2026-12-03, builder: added furnace limit and rollout switch guide (src/guides/how-to-test-a-furnace-limit-and-rollout-switch.html), linked from the pressure switch guide. No Gumroad link yet.
 - 2026-12-06, manager: weekly report written; 3 pages and 1 product checked for Sources and links; Search Console 0 clicks/0 impressions; build clean.
+- 2026-12-07, analyst: Search Console still has no query data (0 clicks, 1 impression); queue rewritten (thermostat 24 V troubleshooting on top; added inducer/igniter, reversing valve, cable ratings). Conduit offset multipliers and shrink values agree across several secondary charts and the trigonometry, but no bender manual was reachable, so the entry stays in UNVERIFIED.md with that noted. Refreshed conduit-offset.html (quick answer, field tip, related links, Sources, new title and description).

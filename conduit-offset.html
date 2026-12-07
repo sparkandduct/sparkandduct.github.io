@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Conduit offset calculator: multiplier, shrink and bend marks | Spark &amp; Duct</title>
-  <meta name="description" content="Conduit offset bending calculator. Enter the offset depth and bend angle to get the distance between bends, the shrink and where to put both marks.">
+  <title>Conduit offset calculator: bend spacing, shrink and marks (10 to 60 degrees) | Spark &amp; Duct</title>
+  <meta name="description" content="Free conduit offset calculator. Enter the offset depth and bend angle (10, 22.5, 30, 45 or 60 degrees) to get the spacing between bends, the shrink and both pencil marks, with a worked example.">
   <meta name="google-site-verification" content="9Jjph1wGWZvhDMevVGi-2LlEz4cs-YyuPY2qOKk0BQs">
   <link rel="canonical" href="https://sparkandduct.github.io/conduit-offset.html">
-  <meta property="og:title" content="Conduit offset calculator: multiplier, shrink and bend marks | Spark &amp; Duct">
-  <meta property="og:description" content="Conduit offset bending calculator. Enter the offset depth and bend angle to get the distance between bends, the shrink and where to put both marks.">
+  <meta property="og:title" content="Conduit offset calculator: bend spacing, shrink and marks (10 to 60 degrees) | Spark &amp; Duct">
+  <meta property="og:description" content="Free conduit offset calculator. Enter the offset depth and bend angle (10, 22.5, 30, 45 or 60 degrees) to get the spacing between bends, the shrink and both pencil marks, with a worked example.">
   <meta property="og:url" content="https://sparkandduct.github.io/conduit-offset.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Spark &amp; Duct">
@@ -36,6 +36,7 @@
     <p class="crumbs"><a href="/">All tools</a></p>
     <h1>Conduit offset bending calculator</h1>
     <p class="lede">Distance between bends, shrink and both pencil marks for an offset at the five angles marked on a hand bender.</p>
+    <p><strong>Quick answer:</strong> at 30&deg;, space the bends 2 &times; the offset depth apart and add 1/4 in. of shrink for every inch of depth. A 6 in. offset needs bends 12 in. apart and loses 1-1/2 in. of length.</p>
 
     <section class="card" id="calc">
       <div class="grid">
@@ -109,7 +110,18 @@
       <p>These are the rounded figures the trade uses. The multiplier is the cosecant of the bend angle, <code>1 &divide; sin(angle)</code>, and the shrink per inch is <code>tan(angle &divide; 2)</code>. The line under the result shows the unrounded trigonometry so you can see how far the rounding moves the answer; at 10&deg; the usual 6.0 multiplier is about 4% over the exact 5.76.</p>
       <p>Shrink is how much the offset shortens the reach of the conduit. If the obstruction is 40 in. from the end and you bend a 6 in. offset at 30&deg;, the shrink is 6 &times; 1/4 = 1.5 in., so the first mark goes at 41.5 in. The second mark is 6 &times; 2.0 = 12 in. back toward the end you measured from, at 29.5 in. Leave the distance box empty if you only need the spacing.</p>
       <p>Fractions are rounded to the nearest 1/16 in. Both bends must be made in the same plane or the offset comes out twisted (a dog leg). Shallower angles pull wire more easily and take more room; 30&deg; is the common middle ground because the multiplier is a round 2.</p>
-      <p>Check the marks on your own bender before cutting to length: makers differ on which mark lines up for an offset, and large conduit bent on a mechanical or hydraulic bender follows that bender's own chart. The total of all bends between pull points is limited by the electrical code, and an offset counts as two bends. For how many conductors the conduit can hold, use the <a href="/conduit-fill.html">conduit fill calculator</a> or read <a href="/guides/conduit-fill-explained.html">conduit fill explained</a>.</p>
+      <p><strong>Field tip:</strong> always set the shrink before you mark from the end of the stick, and bend the first offset in a run on a scrap piece to confirm your bender's mark. Then mark every later offset in that run from the same end so they stay parallel.</p>
+      <p>Check the marks on your own bender before cutting to length: makers differ on which mark lines up for an offset, and large conduit bent on a mechanical or hydraulic bender follows that bender's own chart. The total of all bends between pull points is limited by the electrical code, and an offset counts as two bends. For how many conductors the conduit can hold, use the <a href="/conduit-fill.html">conduit fill calculator</a> or read <a href="/guides/conduit-fill-explained.html">conduit fill explained</a>. Once the conduit is bent, <a href="/box-fill.html">box fill</a> tells you whether the box at the end is big enough, and <a href="/voltage-drop.html">voltage drop</a> checks the length of the run.</p>
+    </section>
+
+    <section class="card">
+      <h2>Sources</h2>
+      <ul>
+        <li>Multipliers (10&deg; 6.0, 22.5&deg; 2.6, 30&deg; 2.0, 45&deg; 1.4, 60&deg; 1.2) and shrink per inch (1/16, 3/16, 1/4, 3/8, 1/2 in.): compared in December 2026 against several published offset bending charts and calculators (for example <a href="https://calcformula.com/offset-bend-calculator/">calcformula.com</a> and <a href="https://pandataps.com/conduit-fill/guides/conduit-bending-multipliers">pandataps.com</a>), which agree. A bender maker's own manual was not opened.</li>
+        <li>Exact values: cosecant of the angle for the multiplier and tan(angle &divide; 2) for shrink per inch, recomputed here. The common 60&deg; multiplier of 1.2 is a rounded 1.155 and the 1/16 in. shrink at 10&deg; is a rounded 0.0875, which is why the page shows the exact figure too.</li>
+        <li>The mark layout (first mark at distance plus shrink, second mark back toward the measured end) is a common method; use the marks on your own bender.</li>
+      </ul>
+      <p class="note">Last checked: December 2026</p>
     </section>
     <h2 class="section">More calculators</h2>
     <ul class="tools">
