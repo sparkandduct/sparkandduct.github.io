@@ -16,7 +16,6 @@ The Analyst owns this list; the Builder takes the top item and deletes it. Keep 
 
 Search Console (2026-12-07, 28 days) still has no query data (0 clicks, 1 impression, home page only), so ranking is from cluster gaps and web demand: phone lookups on a job site, with primary sources available. Condensate drain, blower motor and limit switch were built 2026-12-03 and are off the list.
 
-2. 90-degree conduit bend take-up and stub-up calculator (completes the offset calculator cluster; use bender maker take-up values as source; the offset page now links the conduit pages, add the link back).
 3. Gas furnace manifold pressure and gas valve check (heating cluster; links to ignition, pressure switch and limit switch guides; furnace manuals as sources).
 4. Refrigerant leak check and standing vacuum (micron) test how-to (cooling cluster; links to superheat calculator and 608 quiz; EPA and maker install manuals as sources).
 5. Fire alarm end-of-line resistor and open circuit troubleshooting (extends the ground fault and NAC guides; panel manuals as sources).
@@ -95,3 +94,4 @@ Newest last. One line each: date, worker, what was done.
 - 2026-12-07, analyst: Search Console still has no query data (0 clicks, 1 impression); queue rewritten (thermostat 24 V troubleshooting on top; added inducer/igniter, reversing valve, cable ratings). Conduit offset multipliers and shrink values agree across several secondary charts and the trigonometry, but no bender manual was reachable, so the entry stays in UNVERIFIED.md with that noted. Refreshed conduit-offset.html (quick answer, field tip, related links, Sources, new title and description).
 - 2026-12-09, product maker: made the thermostat wiring and 24 V worksheet (src/pro/thermostat-wiring-worksheet.html, 3 Letter pages, added to the Pro Pack index); not in sitemap, no inbound links, links 200. Left out any normal 24 V range (single source only).
 - 2026-12-10, builder: added thermostat no 24 V R-to-C troubleshooting guide (src/guides/thermostat-no-24-volts-r-to-c.html), linked from the no-C-wire and transformer guides. No Gumroad link yet.
+- 2026-12-10, builder: added 90-degree conduit bend take-up calculator (src/conduit-90-bend-take-up.html, js/conduit-90-bend.js), linked from the conduit offset calculator. Klein and Gardner Bender differ by 1 in. at two sizes; both offered. No Gumroad link yet.

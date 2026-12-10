@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>90-degree conduit bend take-up calculator: stub-up mark for EMT and rigid | Spark &amp; Duct</title>
+  <meta name="description" content="Conduit 90-degree stub-up calculator. Pick the conduit size to get the bender take-up, enter the stub height you need, and read where to put the mark, with the Klein and Gardner Bender take-up values and a worked example.">
+  <meta name="google-site-verification" content="9Jjph1wGWZvhDMevVGi-2LlEz4cs-YyuPY2qOKk0BQs">
+  <link rel="canonical" href="https://sparkandduct.github.io/conduit-90-bend-take-up.html">
+  <meta property="og:title" content="90-degree conduit bend take-up calculator: stub-up mark for EMT and rigid | Spark &amp; Duct">
+  <meta property="og:description" content="Conduit 90-degree stub-up calculator. Pick the conduit size to get the bender take-up, enter the stub height you need, and read where to put the mark, with the Klein and Gardner Bender take-up values and a worked example.">
+  <meta property="og:url" content="https://sparkandduct.github.io/conduit-90-bend-take-up.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Spark &amp; Duct">
+  <meta name="theme-color" content="#26303a">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sparkandduct.github.io/"}, {"@type": "ListItem", "position": 2, "name": "90-degree conduit bend take-up calculator", "item": "https://sparkandduct.github.io/conduit-90-bend-take-up.html"}]}]}</script>
+  <link rel="stylesheet" href="/style.css?v=a86dca38">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#f0b400"/><path d="M18.5 4 8 18h6.5L13 28l11-15h-7z" fill="#26303a"/></svg><span>Spark <span class="amp">&amp;</span> Duct</span></a>
+      <nav>
+        <a href="/" aria-current="page">Tools</a>
+        <a href="/guides/">Guides</a>
+        <a href="/fault-codes/">Codes</a>
+        <a href="/reference/">Reference</a>
+        <a href="/quizzes/">Quizzes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <p class="crumbs"><a href="/">All tools</a></p>
+    <h1>90-degree conduit bend take-up calculator</h1>
+    <p class="lede">Enter the stub height you want and the conduit size. The calculator subtracts the bender take-up and tells you where to put the mark, measured from the end of the conduit.</p>
+    <p><strong>Quick answer:</strong> mark = stub height &minus; take-up. For 1/2 in. EMT the take-up is 5 in., so a 14 in. stub means a mark 9 in. from the end. Line the arrow on the bender up with that mark.</p>
+
+    <section class="card" id="calc">
+      <div class="grid">
+        <label>Conduit size
+          <select id="size">
+            <option value="emt-1/2" selected>1/2 in. EMT (5 in.)</option>
+            <option value="emt-3/4">3/4 in. EMT (6 in.)</option>
+            <option value="emt-1">1 in. EMT (8 in.)</option>
+            <option value="emt-1-1/4-klein">1-1/4 in. EMT, Klein (11 in.)</option>
+            <option value="emt-1-1/4-gb">1-1/4 in. EMT, Gardner Bender (12 in.)</option>
+            <option value="rigid-1/2">1/2 in. rigid (6 in.)</option>
+            <option value="rigid-3/4">3/4 in. rigid (8 in.)</option>
+            <option value="rigid-1-klein">1 in. rigid, Klein (11 in.)</option>
+            <option value="rigid-1-gb">1 in. rigid or IMC, Gardner Bender (12 in.)</option>
+            <option value="custom">Other: type the take-up</option>
+          </select>
+        </label>
+        <label>Take-up (in.)
+          <input id="takeup" type="number" min="0" step="any" value="5" inputmode="decimal">
+        </label>
+        <label>Stub height wanted (in.)
+          <input id="height" type="number" min="0" step="any" value="14" inputmode="decimal">
+        </label>
+      </div>
+    </section>
+
+    <section class="card" aria-live="polite">
+      <h2>Result</h2>
+      <dl class="results">
+        <div><dt>Mark, from the end of the conduit</dt><dd id="outMark"></dd></div>
+        <div><dt>Stub height after the bend</dt><dd id="outCheck"></dd></div>
+      </dl>
+      <p id="status" class="status"></p>
+    </section>
+
+    <div class="ad-slot" data-slot="in content"></div>
+
+    <figure class="diagram">
+      <svg viewBox="0 0 360 170" role="img" aria-label="A conduit bent 90 degrees into an L. The short leg points up and is the stub height. The mark on the long leg is the stub height minus the take-up, measured from the end that gets bent.">
+        <path class="d-line" d="M330 130H110Q70 130 70 90V20"/>
+        <path class="d-thin" d="M30 24V130M25 32L30 22L35 32M25 122L30 132L35 122"/>
+        <text class="d-text" x="10" y="150">Stub height</text>
+        <path class="d-dash" d="M200 104V130"/>
+        <circle class="d-accent" cx="200" cy="130" r="4"/>
+        <text class="d-small" x="206" y="112">Mark</text>
+        <text class="d-small" x="90" y="60">Take-up</text>
+        <text class="d-small" x="90" y="74">is lost in</text>
+        <text class="d-small" x="90" y="88">the bend</text>
+        <text class="d-small" x="330" y="158" text-anchor="end">Measure from this end</text>
+      </svg>
+      <figcaption>The conduit uses up the take-up in the curve, so the mark sits the stub height minus the take-up back from the end.</figcaption>
+    </figure>
+
+    <section class="card note">
+      <h2>How it is worked out</h2>
+      <p><code>mark = stub height &minus; take-up</code></p>
+      <p>Take-up is a fixed number for each bender head. Klein's guide says it is the amount to subtract from the measurement, and that the correct value is printed on each Klein bender head. Gardner Bender calls the same number the bender deduct.</p>
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th>Conduit</th><th>Klein</th><th>Gardner Bender</th></tr></thead>
+          <tbody>
+            <tr><td>1/2 in. EMT</td><td>5 in.</td><td>5 in.</td></tr>
+            <tr><td>3/4 in. EMT</td><td>6 in.</td><td>6 in.</td></tr>
+            <tr><td>1 in. EMT</td><td>8 in.</td><td>8 in.</td></tr>
+            <tr><td>1-1/4 in. EMT</td><td>11 in.</td><td>12 in.</td></tr>
+            <tr><td>1/2 in. rigid</td><td>6 in.</td><td>6 in.</td></tr>
+            <tr><td>3/4 in. rigid</td><td>8 in.</td><td>8 in.</td></tr>
+            <tr><td>1 in. rigid</td><td>11 in.</td><td>12 in. (rigid or IMC)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The two makers differ by an inch on the largest sizes. Use the number marked on your own bender. If the head has no number, bend a scrap piece and measure the stub you get.</p>
+      <p><strong>Worked example:</strong> a 3/4 in. EMT stub has to rise 8-1/2 in. above the floor into a box. The take-up is 6 in., so the mark goes <code>8.5 &minus; 6 = 2.5 in.</code> (2-1/2 in.) from the end. Klein's guide uses this same example. Put the arrow on the bender at that mark, with the hook toward the end you are bending up, and roll the end up to 90&deg; while checking with a level. The free end then stands 8-1/2 in. high. The second line of the result adds the take-up back to the mark as a check.</p>
+      <p><strong>Field tip:</strong> measure the stub height from the floor line to the end of the conduit, not to the box knockout. If the floor is not where the conduit will start, subtract that too before you enter the number. Bend the first stub on a scrap piece and compare it with the calculator before you bend a run of them.</p>
+      <p><strong>Back-to-back bends (a U):</strong> the calculator does not apply take-up here. Mark the distance between the backs of the two bends from the back of the first 90&deg; and line that mark up with the star (or B) on the bender, per Gardner Bender and Klein. The bender is turned to face the other way for the second bend. If the U is tight, Klein says to subtract the stub height from the measured distance, as its guide describes.</p>
+      <p>Use the <a href="/conduit-offset.html">conduit offset calculator</a> when the conduit has to jog around something, <a href="/conduit-fill.html">conduit fill</a> to check wire count, and <a href="/guides/conduit-fill-explained.html">conduit fill explained</a> for the rule behind it. Total bends between pull points are limited by the electrical code; each 90&deg; counts as 90 degrees toward that total.</p>
+    </section>
+
+    <section class="card">
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://images.thdstatic.com/catalog/pdfImages/14/1499368d-3d41-43e9-98cf-8da8676687a7.pdf">Klein Tools conduit bending guide</a> (hosted by The Home Depot): bender take-up table for 90&deg; stub-up bends, the 3/4 in. EMT example, back-to-back method.</li>
+        <li><a href="https://www.gardnerbender.com/-/media/inriver/GAR_BRO_032_1220_Hand%20Bender%20How%20To%20Guide.pdf">Gardner Bender hand bender how-to guide</a>: bender deduct table for EMT and rigid or IMC, back-to-back method.</li>
+        <li><a href="https://www.elliottelectric.com/StaticPages/ElectricalReferences/Guides/electrical-conduit-bending-chart-emt-bender-guide.aspx">Elliott Electric EMT bender guide</a>: 1/2 in. EMT example with 5 in. take-up.</li>
+      </ul>
+      <p class="note">Last checked: December 2026</p>
+    </section>
+    <h2 class="section">More calculators</h2>
+    <ul class="tools">
+  <li><a href="/voltage-drop.html"><strong>Voltage drop calculator</strong><span>Drop, voltage at the load and maximum run length, with a fire alarm NAC preset.</span></a></li>
+  <li><a href="/battery.html"><strong>Fire alarm battery calculator</strong><span>Standby and alarm load to amp-hours, with the safety margin and next battery size.</span></a></li>
+  <li><a href="/conduit-fill.html"><strong>Conduit fill calculator</strong><span>EMT fill for THHN conductors and low voltage cables by outside diameter.</span></a></li>
+  <li><a href="/airflow.html"><strong>HVAC airflow calculators</strong><span>CFM from heat output and temperature rise, cooling airflow and duct velocity.</span></a></li>
+</ul>
+    <div class="ad-slot" data-slot="end of page"></div>
+  </main>
+
+  <footer class="site">
+    <div class="inner">
+      <div class="about">
+        <h2>Spark &amp; Duct</h2>
+        <p>Calculators and reference for low voltage, electrical and HVAC work. Every tool shows its formula; every fact is checked against the manufacturer, the code or the state board.</p>
+        <p>For estimating and study only. Check everything against the current code, the manufacturer's data and the authority having jurisdiction before you build or repair.</p>
+      </div>
+      <div>
+        <h2>Sections</h2>
+        <ul>
+          <li><a href="/">Tools</a></li>
+          <li><a href="/guides/">Guides</a></li>
+          <li><a href="/fault-codes/">Codes</a></li>
+          <li><a href="/reference/">Reference</a></li>
+          <li><a href="/quizzes/">Quizzes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Site</h2>
+        <ul>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html">Contact and corrections</a></li>
+          <li><a href="/privacy.html">Privacy</a></li>
+        </ul>
+      </div>
+      <p class="legal"><span>&copy; 2026 Spark &amp; Duct</span><span>No accounts, no tracking. Calculations run in your browser.</span></p>
+    </div>
+  </footer>
+  <script src="/js/site.js?v=615090e5"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/conduit-90-bend.js"></script>
+</body>
+</html>
