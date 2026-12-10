@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thermostat has no power: find the missing 24 V between R and C | Spark &amp; Duct</title>
+  <meta name="description" content="Blank thermostat or no 24 VAC at R and C? Measure at the thermostat and at the furnace board, then check the fuse, transformer, door switch and wiring short, with a worked example.">
+  <meta name="google-site-verification" content="9Jjph1wGWZvhDMevVGi-2LlEz4cs-YyuPY2qOKk0BQs">
+  <link rel="canonical" href="https://sparkandduct.github.io/guides/thermostat-no-24-volts-r-to-c.html">
+  <meta property="og:title" content="Thermostat has no power: find the missing 24 V between R and C | Spark &amp; Duct">
+  <meta property="og:description" content="Blank thermostat or no 24 VAC at R and C? Measure at the thermostat and at the furnace board, then check the fuse, transformer, door switch and wiring short, with a worked example.">
+  <meta property="og:url" content="https://sparkandduct.github.io/guides/thermostat-no-24-volts-r-to-c.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Spark &amp; Duct">
+  <meta name="theme-color" content="#26303a">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sparkandduct.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://sparkandduct.github.io/guides/"}, {"@type": "ListItem", "position": 3, "name": "Thermostat has no power: find the missing 24 V between R and C", "item": "https://sparkandduct.github.io/guides/thermostat-no-24-volts-r-to-c.html"}]}, {"@type": "Article", "headline": "Thermostat has no power: find the missing 24 V between R and C", "description": "Blank thermostat or no 24 VAC at R and C? Measure at the thermostat and at the furnace board, then check the fuse, transformer, door switch and wiring short, with a worked example.", "mainEntityOfPage": "https://sparkandduct.github.io/guides/thermostat-no-24-volts-r-to-c.html", "publisher": {"@type": "Organization", "name": "Spark & Duct", "url": "https://sparkandduct.github.io/"}}]}</script>
+  <link rel="stylesheet" href="/style.css?v=a86dca38">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#f0b400"/><path d="M18.5 4 8 18h6.5L13 28l11-15h-7z" fill="#26303a"/></svg><span>Spark <span class="amp">&amp;</span> Duct</span></a>
+      <nav>
+        <a href="/">Tools</a>
+        <a href="/guides/" aria-current="page">Guides</a>
+        <a href="/fault-codes/">Codes</a>
+        <a href="/reference/">Reference</a>
+        <a href="/quizzes/">Quizzes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <p class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a></p>
+    <article class="prose">
+      <h1>Thermostat has no power: find the missing 24 V between R and C</h1>
+      <p class="lede">Set the meter to AC volts and read R to C at the furnace or air handler board with the thermostat wires off. About 24 V means the fault is in the wire or thermostat. 0 V means the fuse, transformer or a door switch.</p>
+
+      <div class="callout"><p>Goodman's furnace service manual gives the same test: with the thermostat wires removed, R to C must read 24 VAC. No voltage points to a faulty transformer, open fuse, bad wiring or splice, or an open door interlock switch.</p></div>
+
+      <div class="callout"><p>Line voltage is present at the transformer primary and the board. Turn the power off before moving any wire, and back on only to take a reading. Never put a meter lead or a wire between R and C: that is a dead short across the transformer.</p></div>
+
+      <h2>What the reading tells you</h2>
+      <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>R to C at the board, thermostat wires off</th><th>Then</th></tr></thead>
+        <tbody>
+          <tr><td>About 24 V</td><td>The transformer and fuse are fine. Reconnect the wires and read R to C at the thermostat. If the reading drops or is zero there, there is a short or a break in the cable, or a load is dragging it down (step 4).</td></tr>
+          <tr><td>About half of 24 V (Goodman's manual gives about 13 V on one control)</td><td>The transformer is putting out 24 V but the fuse is open. Check the fuse.</td></tr>
+          <tr><td>0 V</td><td>Read the transformer primary (120 V). No primary voltage: door interlock switch, breaker or disconnect. Primary good, no secondary: the transformer is bad.</td></tr>
+          <tr><td>24 V at the board, 0 V at the thermostat, wires reconnected</td><td>Open conductor, loose splice or a wire nut left off. Check R and C at both ends of the cable.</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <figure class="diagram">
+        <svg viewBox="0 0 360 160" role="img" aria-label="Low-voltage circuit: a 24 V transformer with a fuse on the R side, a cable to the thermostat, and two meter points: A at the board with the thermostat wires off, B at the thermostat.">
+          <rect class="d-box" x="8" y="30" width="96" height="100" rx="4"/>
+          <rect class="d-box" x="270" y="30" width="82" height="100" rx="4"/>
+          <text class="d-text d-strong" x="56" y="52" text-anchor="middle">Board</text>
+          <text class="d-small" x="56" y="70" text-anchor="middle">transformer</text>
+          <text class="d-small" x="56" y="88" text-anchor="middle">and fuse</text>
+          <text class="d-text d-strong" x="311" y="52" text-anchor="middle">Thermostat</text>
+          <path class="d-line" d="M104 90H270"/>
+          <path class="d-line" d="M104 112H270"/>
+          <text class="d-small" x="187" y="84" text-anchor="middle">R</text>
+          <text class="d-small" x="187" y="130" text-anchor="middle">C</text>
+          <circle class="d-accent" cx="130" cy="90" r="4"/>
+          <circle class="d-accent" cx="130" cy="112" r="4"/>
+          <circle class="d-accent" cx="244" cy="90" r="4"/>
+          <circle class="d-accent" cx="244" cy="112" r="4"/>
+          <text class="d-small d-strong" x="130" y="150" text-anchor="middle">A</text>
+          <text class="d-small d-strong" x="244" y="150" text-anchor="middle">B</text>
+        </svg>
+        <figcaption>Read at A with the cable off the board, then at B with it connected. The difference between the two readings tells you whether the fault is in the equipment or the cable.</figcaption>
+      </figure>
+
+      <h2>Step 1: Look at the thermostat</h2>
+      <p>Honeywell's T6 Pro troubleshooting list for a blank display is: check the circuit breaker, make sure the power switch at the heating and cooling system is on, make sure the furnace door is closed securely, and make sure the C wire is connected.</p>
+      <p>Also look at the R and Rc terminals. On a one-transformer system the metal jumper between R and Rc stays in place (Honeywell's instructions). Take it out only when two separate transformers feed R and Rc.</p>
+
+      <h2>Step 2: Measure at the board with the thermostat wires off</h2>
+      <ol>
+        <li>Power off. Open the blower door and find the thermostat terminal strip on the control board.</li>
+        <li>Pull the thermostat wires off the strip (this is Goodman's step). Tag them first.</li>
+        <li>Power on with the door switch closed. Read AC volts from R to C.</li>
+        <li>Use the table above. The furnace has no power unless the blower door switch is pressed in, so a dead board with the door off is normal. Do not defeat the switch for longer than the reading takes.</li>
+      </ol>
+
+      <h2>Step 3: Find the fuse</h2>
+      <p>Many furnace and air handler boards carry a small fuse in the 24 V circuit. The Goodman wiring diagram for the furnace in the sources shows a 3 A fuse. Replace it with the same amperage and type the board is marked for. The fuse protects a 40 VA transformer (about 1.7 A at full load); a bigger fuse leaves the transformer and the board unprotected.</p>
+      <p>Some control boards detect the open fuse themselves. Goodman's integrated control shows code EE5 and shuts down all furnace operation except the display; the manual gives a short in the low voltage wiring, inside or outside the furnace, as the probable cause.</p>
+      <p>A fuse that blows again right away means a short or a shunt is still connected. Do not keep feeding it.</p>
+
+      <h2>Step 4: Find what blew the fuse</h2>
+      <p>Take the thermostat wires off the board and install a fresh fuse. If it holds, the fault is in the cable, the thermostat or a load on the other end. Put the wires back one at a time, with the power off between each, and watch the fuse:</p>
+      <ol>
+        <li>Check the cable at the thermostat for stray strands touching R and C, and for staples through the cable.</li>
+        <li>Check the outdoor unit. The contactor coil, a float switch, a pressure switch and any accessory wired to R and C are on the same 24 V circuit. A bad contactor coil is a common cause (see <a href="/guides/how-to-test-a-contactor-and-relay.html">how to test a contactor and relay</a>).</li>
+        <li>If you suspect a load, measure its resistance with the power off and the wires off the board. A 24 V coil that reads far lower than its rating draws too much current.</li>
+      </ol>
+      <p>With the power off and both ends of the cable off their terminals, a meter on ohms across R and C should read open. Any reading means two conductors are touching somewhere in the wall.</p>
+
+      <section class="card">
+        <h2>How it is worked out</h2>
+        <p>Transformer full-load current is VA divided by volts: <code>40 VA / 24 V = 1.67 A</code>. The lowest resistance the whole circuit can have before it asks for more than that is <code>24 V / 1.67 A = 14.4 ohm</code> (ACHR News works the same sum for a 40 VA transformer).</p>
+        <p><strong>Worked example:</strong> the furnace board fuse keeps opening. With the power off and the thermostat wires off the board, you read the outdoor contactor coil across its two terminals and get 10 ohm. At 24 V that coil draws <code>24 V / 10 ohm = 2.4 A</code>, more than the 1.67 A the transformer can hold. The coil is shunted and has to be replaced. ACHR News calls a reading like this a shunt, not a short, since it is lower than normal rather than 0 ohm.</p>
+        <p>The 10 ohm figure is an example. Read the coil rating off the contactor or its datasheet and compare against that.</p>
+      </section>
+      <div class="ad-slot" data-slot="in content"></div>
+
+      <h2>Keep the next call short</h2>
+      <ul>
+        <li>If the thermostat needs a C wire and the cable has none, see <a href="/guides/thermostat-no-c-wire.html">thermostat with no C wire</a>.</li>
+        <li>If the fuse opens only when a certain accessory runs, see <a href="/guides/how-to-size-a-control-transformer.html">how to size a control transformer</a>: loads add up in VA.</li>
+        <li>Terminal letters are a convention, so confirm each one against <a href="/reference/thermostat-wire-colors.html">thermostat wire colors</a> and the board's own labels.</li>
+        <li>If a float switch is wired in series with R, a clogged drain can open the circuit. See the <a href="/guides/ac-condensate-drain-clog-float-switch.html">condensate drain guide</a>.</li>
+      </ul>
+
+      <section class="card">
+        <h2>Sources</h2>
+        <ul>
+          <li><a href="https://cdn.shopify.com/s/files/1/0785/1494/6352/files/GMVM97_GCVM97_service_manual.pdf">Goodman GMVM97/GCVM97 service manual</a>: S-4 checking transformer and control circuit (R to C must read 24 VAC; causes of no voltage), 40 VA transformer, EE5 open fuse code, 3 A fuse on the wiring diagram, about 13 V reading with a blown fuse.</li>
+          <li><a href="https://digitalassets.resideo.com/damroot/Original/10014/33-00130EF.pdf">Honeywell Home thermostat user and installation guide (33-00130EF)</a>: C wire brings 24 VAC power; the 69-2715EF troubleshooting list for a blank display.</li>
+          <li><a href="https://www.honeywellhome.com/us/en/support/air/thermostats/t6-Pro/article/installing-your-t6-Pro-Programmable-thermostat/">Honeywell Home T6 Pro installation page</a>: R and Rc jumper stays for one transformer.</li>
+          <li><a href="https://www.achrnews.com/articles/136760-btu-buddy-180-low-voltage-circuit-problems">ACHR News: low voltage circuit problems</a>: 40 VA / 24 V = 1.67 A, minimum resistance, shunt versus short.</li>
+        </ul>
+        <p>The 3 A fuse and the 13 V reading are from one furnace maker's manual. Other makers use other fuse ratings and sizes, so use what the board is marked for. Whether the half-voltage reading holds on other boards has not been confirmed. Last checked: December 2026</p>
+      </section>
+    </article>
+    <h2 class="section">More guides</h2>
+    <ul class="tools">
+  <li><a href="/guides/ac-running-but-not-cooling.html"><strong>AC running but not cooling: what to check</strong><span>Step-by-step checks from the thermostat to the outdoor unit.</span></a></li>
+  <li><a href="/guides/fire-alarm-ground-fault.html"><strong>How to find a ground fault on a fire alarm panel</strong><span>Isolate the circuit, then halve the run until you find it.</span></a></li>
+  <li><a href="/guides/furnace-will-not-ignite.html"><strong>Furnace will not ignite: troubleshooting by stage</strong><span>Watch where the start-up sequence stops and go straight to the part that fails there.</span></a></li>
+  <li><a href="/guides/heat-pump-blowing-cold-air.html"><strong>Heat pump blowing cold air in heating mode: what to check</strong><span>Defrost, thermostat, airflow, auxiliary heat, reversing valve or charge: the check order for a heat pump that blows cool air on heat.</span></a></li>
+</ul>
+    <div class="ad-slot" data-slot="end of page"></div>
+  </main>
+
+  <footer class="site">
+    <div class="inner">
+      <div class="about">
+        <h2>Spark &amp; Duct</h2>
+        <p>Calculators and reference for low voltage, electrical and HVAC work. Every tool shows its formula; every fact is checked against the manufacturer, the code or the state board.</p>
+        <p>For estimating and study only. Check everything against the current code, the manufacturer's data and the authority having jurisdiction before you build or repair.</p>
+      </div>
+      <div>
+        <h2>Sections</h2>
+        <ul>
+          <li><a href="/">Tools</a></li>
+          <li><a href="/guides/">Guides</a></li>
+          <li><a href="/fault-codes/">Codes</a></li>
+          <li><a href="/reference/">Reference</a></li>
+          <li><a href="/quizzes/">Quizzes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Site</h2>
+        <ul>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html">Contact and corrections</a></li>
+          <li><a href="/privacy.html">Privacy</a></li>
+        </ul>
+      </div>
+      <p class="legal"><span>&copy; 2026 Spark &amp; Duct</span><span>No accounts, no tracking. Calculations run in your browser.</span></p>
+    </div>
+  </footer>
+  <script src="/js/site.js?v=615090e5"></script>
+</body>
+</html>
