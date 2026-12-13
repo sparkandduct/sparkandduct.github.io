@@ -1,7 +1,7 @@
 [
  {
   "rank": 1,
-  "item": "90-degree conduit bend take-up calculator"
+  "item": "Refrigerant leak check and micron vacuum test"
  },
  {
   "rank": 2,
@@ -9,7 +9,7 @@
  },
  {
   "rank": 3,
-  "item": "Motor full-load current reference"
+  "item": "Furnace inducer motor and hot surface igniter test"
  },
  {
   "rank": 4,
@@ -17,10 +17,10 @@
  },
  {
   "rank": 5,
-  "item": "Thermostat low-voltage troubleshooting"
+  "item": "Motor full-load current reference"
  },
  {
   "rank": 6,
-  "item": "Refrigerant leak check and micron vacuum test"
+  "item": "Heat pump reversing valve test"
  }
 ]

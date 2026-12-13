@@ -95,3 +95,4 @@ Newest last. One line each: date, worker, what was done.
 - 2026-12-10, builder: added thermostat no 24 V R-to-C troubleshooting guide (src/guides/thermostat-no-24-volts-r-to-c.html), linked from the no-C-wire and transformer guides. No Gumroad link yet.
 - 2026-12-10, builder: added 90-degree conduit bend take-up calculator (src/conduit-90-bend-take-up.html, js/conduit-90-bend.js), linked from the conduit offset calculator. Klein and Gardner Bender differ by 1 in. at two sizes; both offered. No Gumroad link yet.
 - 2026-12-10, builder: added gas furnace manifold pressure check guide (src/guides/gas-furnace-manifold-pressure-check.html), linked from the furnace-will-not-ignite guide. Goodman and York agree on 3.5 in. w.c. natural high fire only; page sends reader to the rating plate. No Gumroad link yet.
+- 2026-12-13, manager: weekly report written; 3 pages and 1 product checked for Sources and links; Search Console 0 clicks/0 impressions; build clean.

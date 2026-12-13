@@ -1,5 +1,23 @@
 [
  {
+  "added": "2026-12-10",
+  "title": "Gas furnace manifold pressure check",
+  "kind": "Guide",
+  "url": "https://sparkandduct.github.io/guides/gas-furnace-manifold-pressure-check.html"
+ },
+ {
+  "added": "2026-12-10",
+  "title": "90-degree conduit bend take-up calculator",
+  "kind": "Calculator",
+  "url": "https://sparkandduct.github.io/conduit-90-bend-take-up.html"
+ },
+ {
+  "added": "2026-12-10",
+  "title": "Thermostat with no 24 V between R and C",
+  "kind": "Guide",
+  "url": "https://sparkandduct.github.io/guides/thermostat-no-24-volts-r-to-c.html"
+ },
+ {
   "added": "2026-12-03",
   "title": "How to test a furnace limit and rollout switch",
   "kind": "Guide",
@@ -52,23 +70,5 @@
   "title": "Ethernet T568A and T568B pinout reference",
   "kind": "Reference",
   "url": "https://sparkandduct.github.io/reference/ethernet-t568a-t568b-pinout.html"
- },
- {
-  "added": "2026-11-12",
-  "title": "PoE voltage drop and cable length calculator",
-  "kind": "Calculator",
-  "url": "https://sparkandduct.github.io/poe-voltage-drop.html"
- },
- {
-  "added": "2026-11-12",
-  "title": "Thermostat with no C wire: options and wiring",
-  "kind": "Guide",
-  "url": "https://sparkandduct.github.io/guides/thermostat-no-c-wire.html"
- },
- {
-  "added": "2026-11-12",
-  "title": "How to test a run capacitor",
-  "kind": "Guide",
-  "url": "https://sparkandduct.github.io/guides/how-to-test-a-run-capacitor.html"
  }
 ]
