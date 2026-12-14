@@ -14,15 +14,18 @@ One lever at a time, four weeks apart (see the rules). Newest last.
 
 The Analyst owns this list; the Builder takes the top item and deletes it. Keep about ten items, most valuable first. Alternate calculators with content pages where the value is close.
 
-Search Console (2026-12-07, 28 days) still has no query data (0 clicks, 1 impression, home page only), so ranking is from cluster gaps and web demand: phone lookups on a job site, with primary sources available. Condensate drain, blower motor and limit switch were built 2026-12-03 and are off the list.
+Search Console (2026-12-14, 28 days) still has no query data (0 clicks, 1 impression, home page only), so ranking is from cluster gaps and web demand: phone lookups on a job site, with primary sources available. Items 4 to 10 of the last queue stay, reordered; three new items added (4 to 20 mA scaling, gas valve test, NTC thermistor check). Motor full-load current table dropped: it needs NEC Table 430.250 values copied wholesale and no primary source is reachable.
 
-4. Refrigerant leak check and standing vacuum (micron) test how-to (cooling cluster; links to superheat calculator and 608 quiz; EPA and maker install manuals as sources).
-5. Fire alarm end-of-line resistor and open circuit troubleshooting (extends the ground fault and NAC guides; panel manuals as sources).
-6. Furnace inducer motor and hot surface igniter test (fills the gap between the ignition guide and the pressure switch guide; furnace manuals as sources; skip if it only repeats the ignition guide).
+1. Furnace inducer motor and hot surface igniter test (fills the gap between the ignition guide and the pressure switch guide; furnace manuals as sources; skip if it only repeats the ignition guide).
+2. Refrigerant leak check and standing vacuum (micron) test how-to (cooling cluster; links to superheat calculator and 608 quiz; EPA and maker install manuals as sources).
+3. 4 to 20 mA loop scaling calculator (low voltage hub; pure math from the ISA/loop definition, plus a field tip on checking a 4 mA dead zero; links to Ohm's law and multimeter guide).
+4. Fire alarm end-of-line resistor and open circuit troubleshooting (extends the ground fault and NAC guides; panel manuals as sources).
+5. Heat pump reversing valve test (extends the heat pump cold air guide; maker manuals as sources).
+6. Furnace gas valve test, 24 V and coil resistance (follows the manifold pressure and ignition guides; furnace manuals as sources).
 7. EPA 608 Type II practice quiz (copy the structure of src/quizzes/epa-608-core-practice.html; 40 CFR 82 as source).
-8. Motor full-load current reference (NEC Table 430.250 values; needs a second source; links from three-phase calculator).
-9. Heat pump reversing valve test (extends the heat pump cold air guide; maker manuals as sources).
-10. Low voltage cable types and ratings: CM, CL2, plenum and riser (cluster with PoE and T568 pages; cable maker datasheets and NEC article 725/800 wording from a primary source).
+8. NTC thermistor and temperature sensor check, resistance versus temperature (thermostat, ECM and defrost sensors; maker sensor tables as primary sources; no invented values).
+9. Low voltage cable types and ratings: CM, CL2, plenum and riser (cluster with PoE and T568 pages; cable maker datasheets and NEC article 725/800 wording from a primary source).
+10. Mini split basics: what the indoor and outdoor wiring terminals mean (only if a maker installation manual is reachable; otherwise replace with a thermostat staging how-to).
 
 Dropped: Lennox furnace fault codes (no Lennox manual reachable in four runs; re-add only with a primary source).
 
@@ -96,3 +99,4 @@ Newest last. One line each: date, worker, what was done.
 - 2026-12-10, builder: added 90-degree conduit bend take-up calculator (src/conduit-90-bend-take-up.html, js/conduit-90-bend.js), linked from the conduit offset calculator. Klein and Gardner Bender differ by 1 in. at two sizes; both offered. No Gumroad link yet.
 - 2026-12-10, builder: added gas furnace manifold pressure check guide (src/guides/gas-furnace-manifold-pressure-check.html), linked from the furnace-will-not-ignite guide. Goodman and York agree on 3.5 in. w.c. natural high fire only; page sends reader to the rating plate. No Gumroad link yet.
 - 2026-12-13, manager: weekly report written; 3 pages and 1 product checked for Sources and links; Search Console 0 clicks/0 impressions; build clean.
+- 2026-12-14, analyst: Search Console still has no query data (0 clicks, 1 impression); queue rewritten (inducer/igniter and leak/vacuum on top; added 4-20 mA calculator, gas valve, NTC thermistor; dropped motor FLC table). THHN 3 AWG to 4/0 areas still lack a primary source (ICC and NFPA hosts blocked); noted in UNVERIFIED.md. Refreshed multimeter-buying-guide.html (answer first, picks table, field tip, related links, Sources, new title and description).

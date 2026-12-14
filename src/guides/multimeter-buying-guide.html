@@ -1,6 +1,6 @@
 <!--
-title: What to look for in a multimeter
-description: A buying guide to multimeters for HVAC, electrical and low voltage work: safety category ratings, true RMS, and the features each trade actually uses.
+title: Multimeter features for HVAC, electrical and low voltage work
+description: What CAT II, III and IV mean, when true RMS and low impedance mode matter, and which meter functions HVAC, fire alarm and electrical techs use daily.
 section: guides
 group: buying
 order: 1
@@ -8,11 +8,21 @@ summary: Safety ratings first, then the features each trade actually uses.
 -->
     <article class="prose">
       <h1>What to look for in a multimeter</h1>
-      <p class="lede">Buy on safety rating first, then on the measurements your trade needs.</p>
+      <p class="lede">Buy on safety rating first, then on the measurements your trade needs. For panels and equipment, that means a meter marked CAT III 600 V or higher with a lab listing mark, fused amp jacks and true RMS.</p>
+
+      <h2>Common picks by job</h2>
+      <table>
+        <thead><tr><th>Work</th><th>Minimum rating</th><th>Must have</th></tr></thead>
+        <tbody>
+          <tr><td>Plug-in loads, 24 V controls</td><td>CAT II 300 V or better</td><td>Continuity beeper, VAC and VDC</td></tr>
+          <tr><td>Panels, feeders, HVAC equipment</td><td>CAT III 600 V</td><td>True RMS, fused amps, clamp or amp input</td></tr>
+          <tr><td>Service entrance, meter bases, outdoor feeders</td><td>CAT IV 600 V or CAT III 1000 V</td><td>Lab listing mark, rated leads</td></tr>
+        </tbody>
+      </table>
 
       <h2>Safety comes first</h2>
       <ul>
-        <li><strong>Category rating.</strong> Meters are rated by where on an electrical system they are safe to use. CAT II is for plug-in loads, CAT III is for panels, feeders and fixed equipment, and CAT IV is for the service entrance and outdoors. For work in panels and on equipment, look for CAT III 600 V at a minimum.</li>
+        <li><strong>Category rating.</strong> Meters are rated by where on an electrical system they are safe to use. CAT II is for plug-in loads, CAT III is for panels, feeders and fixed equipment, and CAT IV is for the origin of the installation, such as the service entrance and the utility meter. A higher category means the meter is built to survive larger voltage spikes on that part of the system; the voltage number next to it is the most it should be used on. For work in panels and on equipment, look for CAT III 600 V at a minimum.</li>
         <li><strong>Independent testing.</strong> A rating printed on the case means little without a mark from a testing lab such as UL, ETL or CSA.</li>
         <li><strong>Fused current inputs.</strong> The amp jacks should be protected by high-rupture fuses, not small glass ones.</li>
         <li><strong>Leads.</strong> Leads carry their own category rating. Replace cracked or loose ones; they are the cheapest part of the kit and the part in your hands.</li>
@@ -29,16 +39,16 @@ summary: Safety ratings first, then the features each trade actually uses.
       <h2>By trade</h2>
       <h3>HVAC</h3>
       <ul>
-        <li><strong>Microamps DC</strong> for flame sensor current, which is typically only a few microamps.</li>
-        <li><strong>Capacitance</strong> for run and start capacitors.</li>
+        <li><strong>Microamps DC</strong> for flame sensor current, which is only a few microamps. See <a href="/guides/furnace-will-not-ignite.html">Furnace will not ignite</a> for how to read it.</li>
+        <li><strong>Capacitance</strong> for run and start capacitors. See <a href="/guides/how-to-test-a-run-capacitor.html">How to test a run capacitor</a>.</li>
         <li><strong>Temperature</strong> with a thermocouple input.</li>
         <li><strong>A clamp</strong> for motor and compressor current. Many HVAC technicians carry a clamp meter with these functions built in as their main meter.</li>
       </ul>
 
       <h3>Fire alarm and low voltage</h3>
       <ul>
-        <li><strong>Good DC voltage resolution</strong> for 12 and 24 V circuits and for voltage drop checks at the end of a run.</li>
-        <li><strong>Resistance up to tens of megohms</strong> for end-of-line resistors and for chasing ground faults.</li>
+        <li><strong>Good DC voltage resolution</strong> for 12 and 24 V circuits and for voltage drop checks at the end of a run. Compare your reading with the <a href="/voltage-drop.html">voltage drop calculator</a>.</li>
+        <li><strong>Resistance up to tens of megohms</strong> for end-of-line resistors and for chasing ground faults. See <a href="/guides/fire-alarm-ground-fault.html">Fire alarm ground faults</a>.</li>
         <li><strong>Milliamps DC</strong> for device current and 4 to 20 mA loops.</li>
       </ul>
 
@@ -49,6 +59,24 @@ summary: Safety ratings first, then the features each trade actually uses.
         <li><strong>A separate non-contact tester</strong> as a first check only. Always confirm with the meter on a known live source before and after testing a circuit as dead.</li>
       </ul>
 
+      <h2>Field tip: check the meter before you trust it</h2>
+      <p>Before a dead-circuit check, touch the leads to a source you know is live, such as a nearby receptacle, and confirm the meter reads it. Test the circuit. Then check the known source again. If the meter fails the second check, its fuse or leads went bad during the job, and the "dead" reading means nothing. A voltage that shows on a long unloaded run but collapses in LoZ mode is induced, not a live feed; a normal high impedance reading cannot tell the two apart.</p>
+
       <h2>What not to pay for</h2>
       <p>Bluetooth logging, graphing screens and very high accuracy figures matter in a lab and rarely in the field. A mid-range true RMS meter with the right category rating from an established brand will outlast several cheaper ones.</p>
+
+      <h2>Related pages</h2>
+      <ul>
+        <li><a href="/guides/how-to-test-a-contactor-and-relay.html">How to test a contactor and relay</a></li>
+        <li><a href="/guides/how-to-test-a-blower-motor.html">How to test a blower motor</a></li>
+        <li><a href="/ohms-law.html">Ohm's law calculator</a></li>
+      </ul>
+
+      <h2>Sources</h2>
+      <ul>
+        <li>Fluke, "IEC category ratings: use the right tools for the job" (CAT II to CAT IV definitions, based on IEC 61010-1). Read through search summaries; the Fluke site was not reachable from the unattended run.</li>
+        <li>Fluke, "Who sets the rules" (OSHA Subpart S and NFPA 70E expect test equipment rated for the circuit; NFPA 70E points to ANSI/ISA 61010-1 and UL 61010-1).</li>
+        <li>ANSI/ISA 61010-1 / UL 61010-1, safety requirements for electrical measuring equipment (standard text not opened).</li>
+      </ul>
+      <p>Last checked: December 2026. Features and category numbers shown on the case of your own meter, and its manual, override anything here.</p>
     </article>
