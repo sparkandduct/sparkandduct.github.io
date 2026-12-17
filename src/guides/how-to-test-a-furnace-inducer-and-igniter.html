@@ -1,0 +1,93 @@
+<!--
+title: Furnace inducer motor and hot surface igniter test
+description: Test a gas furnace draft inducer and hot surface igniter with a meter: 120 V at the motor and igniter, cold ohms, igniter amp draw, wheel and bearing checks. Goodman and Carrier manual figures, with what each reading means.
+section: guides
+group: how-to
+order: 13
+summary: Test the draft inducer and the hot surface igniter with voltage, cold resistance and amp draw, and tell a bad part from a bad board.
+-->
+    <article class="prose">
+      <h1>Furnace inducer motor and hot surface igniter test</h1>
+      <p class="lede">Both parts get 120 V from the control board, so test them the same way: first find out whether the board is sending voltage at the right moment, then test the part. Voltage present and no action means the part has failed. No voltage means look at the board, its wiring or the safety circuit ahead of it. A good igniter reads a few dozen ohms cold and draws a fraction of an amp while it glows.</p>
+
+      <div class="callout"><p>Both tests need line voltage on the board, so keep your hands clear while the furnace runs and cut power before you touch a wire or a part. Do not bypass a pressure switch or limit to make the igniter glow.</p></div>
+
+      <h2>Which part to test first</h2>
+      <p>Watch one start-up. The inducer runs first, the pressure switch closes, then the igniter warms. See <a href="/guides/furnace-will-not-ignite.html">furnace will not ignite</a> for the full sequence.</p>
+      <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>What you see</th><th>Test</th></tr></thead>
+        <tbody>
+          <tr><td>Call for heat, board lit, inducer never starts</td><td>Inducer, steps 1 to 3 below</td></tr>
+          <tr><td>Inducer hums or spins slowly, or is noisy</td><td>Inducer, step 4</td></tr>
+          <tr><td>Inducer runs, igniter never glows</td><td>First check the <a href="/guides/how-to-test-a-furnace-pressure-switch.html">pressure switch</a> and <a href="/guides/how-to-test-a-furnace-limit-and-rollout-switch.html">limit and rollout switches</a>, then the igniter</td></tr>
+          <tr><td>Igniter glows, gas valve never opens</td><td>Not an igniter problem; see the gas valve and flame sensor sections of the ignition guide</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h2>Inducer motor</h2>
+      <ol>
+        <li>With power off, look at the wheel. Spin it by hand. It should turn freely and not rub the housing (Carrier's inducer check asks for both). A seized or rubbing wheel is a mechanical fault: stop here.</li>
+        <li>Restore power and call for heat. Read AC volts at the inducer connection on the board during the first seconds of the call. Carrier's check is 120 V between the I1 and I2 terminals on the control board. Goodman's check is 120 V between pins 3 and 4 of the 5-pin connector on the board for low stage, and pins 2 and 4 for high stage. Your wiring diagram shows the right pins for your furnace.</li>
+        <li>Read the result.
+          <ul>
+            <li>No 120 V at the board: check the door switch, the connector and the board, and that the call for heat reached the board.</li>
+            <li>120 V at the board but none at the motor: an open wire or a bad terminal between them. Carrier says to check the connector pins and the leads.</li>
+            <li>120 V at the motor and it does not run, or runs slowly: bad motor, a bad run capacitor on motors that have one, or a seized bearing.</li>
+          </ul>
+        </li>
+        <li>For a noisy or slow inducer, power off and rotate the wheel again. Roughness or play in the shaft points to the bearings. Run capacitor, if the motor has one: test it with the method in <a href="/guides/how-to-test-a-run-capacitor.html">how to test a run capacitor</a>.</li>
+      </ol>
+      <p>Variable-speed and modulating inducers are different. On some Goodman modulating furnaces the board feeds three motor wires 15 to 110 V AC depending on the firing rate, and the manual gives equal winding resistance within 5%, about 14 to 17 &ohm; at room temperature. On the Carrier 58MVP the motor also takes a DC speed signal and the manual lists voltage ranges for it. Do not put a plain-motor expectation on these. Use the maker's table, and replace the whole motor assembly only after the 120 V and the signal both check out.</p>
+
+      <h2>Hot surface igniter</h2>
+      <h3>Step 1: Confirm the board is powering it</h3>
+      <p>With the inducer running and the pressure switch closed, measure the igniter supply during warm-up. Goodman's check is 120 V between pins 1 and 5 of the 5-pin connector on the board during the preheat cycle. No voltage there means the board is holding it off, usually a pressure switch that has not closed. If the voltage is there and the igniter stays dark, go to step 2.</p>
+
+      <h3>Step 2: Read the cold resistance</h3>
+      <ol>
+        <li>Cut power. Open the burner compartment. Let the igniter cool to room temperature.</li>
+        <li>Unplug the igniter from the harness so you read only the igniter.</li>
+        <li>Set the meter to ohms and read across the two leads.</li>
+        <li>Compare with the range for that igniter.</li>
+      </ol>
+      <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>Igniter</th><th>Cold resistance</th><th>Source</th></tr></thead>
+        <tbody>
+          <tr><td>Goodman 120 V silicon nitride, 70 to 77&deg;F</td><td>37 to 68 &ohm;</td><td>Goodman service manual</td></tr>
+          <tr><td>Norton silicon carbide, Model 201 (34-second warm-up)</td><td>45 to 400 &ohm;</td><td>ACHR News, Norton</td></tr>
+          <tr><td>Norton silicon carbide, Model 271 (17-second warm-up)</td><td>40 to 75 &ohm;</td><td>ACHR News, Norton</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Ranges depend on the part, so use the one printed on the replacement or in your manual. An open reading (OL) means a broken element: replace it. ACHR News adds that an old igniter reads higher than a new one, but should not read more than double its resistance when installed, and that a reading outside the maker's range means a damaged tip.</p>
+
+      <h3>Step 3: Measure amp draw while it glows</h3>
+      <p>If the cold reading is in range but the igniter still fails to light the burners, measure the current in the igniter leg during preheat with a clamp meter. Goodman gives a steady state current at 120 V of 0.37 to 0.68 A for its nitride igniter. ACHR News gives a ceiling of 4.75 A for the Norton parts. Low current with good voltage means a weakening element. Look at the part too: a bright white line across a leg during heat-up can mark a crack (ACHR News).</p>
+
+      <h3>Step 4: Look for what killed it</h3>
+      <ul>
+        <li><strong>High line voltage.</strong> ACHR News says life drops above about 125 V and an igniter can burn out near 132 V. Read the supply at the furnace.</li>
+        <li><strong>Contamination.</strong> Drywall dust, fiberglass, sealants and condensate dripping on the element.</li>
+        <li><strong>Short cycling, delayed ignition or an overgassed burner.</strong> Fix these or the next igniter fails the same way. See <a href="/guides/gas-furnace-manifold-pressure-check.html">gas furnace manifold pressure</a>.</li>
+        <li><strong>Handling.</strong> Goodman warns that touching the element with bare fingers, rough handling or vibration can cause early failure. Hold it by the ceramic base, and install the new one in the same position, since flame has to reach it.</li>
+      </ul>
+
+      <h2>Worked example</h2>
+      <p>A furnace starts its inducer, the pressure switch closes, and the igniter never glows. At the board connector the meter reads 121 V during preheat, so the board is doing its job. Power off, igniter unplugged and cool, the leads read 52 &ohm;, inside Goodman's 37 to 68 &ohm; range for a nitride igniter. Plugged back in, the clamp meter reads 0.50 A during preheat, inside 0.37 to 0.68 A, so the igniter is fine and the problem is downstream (gas valve, flame proving). Had the leads read OL, or had the board shown 121 V and the clamp meter 0 A, the igniter would be replaced. The readings are made up for this example.</p>
+
+      <p>Related: <a href="/guides/furnace-will-not-ignite.html">furnace will not ignite</a>, <a href="/guides/how-to-test-a-furnace-pressure-switch.html">how to test a furnace pressure switch</a>, <a href="/guides/how-to-test-a-blower-motor.html">how to test a blower motor</a>, <a href="/fault-codes/goodman-furnace-codes.html">Goodman furnace fault codes</a>, and the <a href="/ohms-law.html">Ohm's law calculator</a>.</p>
+
+      <section class="card">
+        <h2>Sources</h2>
+        <ul>
+          <li><a href="https://cdn.shopify.com/s/files/1/0785/1494/6352/files/GMVM97_GCVM97_service_manual.pdf">Goodman modulating furnace service manual (GMVM97 and GCVM97, RS6612015r3)</a>: igniter resistance and current, 120 V checks at the board connector, handling warning. The 37 to 68 &ohm; range and 0.37 to 0.68 A appear in the section for the 120 V silicon nitride igniter.</li>
+          <li><a href="https://www.manualslib.com/manual/1188865/Goodman-Gmvm.html?page=69">Goodman GMVM service manual, section S-303</a>: modulating inducer winding resistance.</li>
+          <li><a href="https://www.manualslib.com/manual/558737/Carrier-58mvp.html?page=37">Carrier 58MVP manual, inducer quick motor test</a>: wheel checks, 120 V at I1 and I2, DC signal ranges.</li>
+          <li><a href="https://www.achrnews.com/articles/84360-hot-surface-igniter-operation-and-troublehooting">ACHR News: hot surface igniter operation and troubleshooting</a>: Norton resistance ranges, double-resistance rule, amp ceiling, voltage limits, causes of failure.</li>
+        </ul>
+        <p>Resistance and current figures are for the parts named and vary by maker and model. Use your furnace's own manual. Last checked: December 2026</p>
+      </section>
+    </article>
