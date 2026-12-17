@@ -16,14 +16,13 @@ The Analyst owns this list; the Builder takes the top item and deletes it. Keep 
 
 Search Console (2026-12-14, 28 days) still has no query data (0 clicks, 1 impression, home page only), so ranking is from cluster gaps and web demand: phone lookups on a job site, with primary sources available. Items 4 to 10 of the last queue stay, reordered; three new items added (4 to 20 mA scaling, gas valve test, NTC thermistor check). Motor full-load current table dropped: it needs NEC Table 430.250 values copied wholesale and no primary source is reachable.
 
-1. 4 to 20 mA loop scaling calculator (low voltage hub; pure math from the ISA/loop definition, plus a field tip on checking a 4 mA dead zero; links to Ohm's law and multimeter guide).
-2. Fire alarm end-of-line resistor and open circuit troubleshooting (extends the ground fault and NAC guides; panel manuals as sources).
-3. Heat pump reversing valve test (extends the heat pump cold air guide; maker manuals as sources).
-4. Furnace gas valve test, 24 V and coil resistance (follows the manifold pressure and ignition guides; furnace manuals as sources).
-5. EPA 608 Type II practice quiz (copy the structure of src/quizzes/epa-608-core-practice.html; 40 CFR 82 as source).
-6. NTC thermistor and temperature sensor check, resistance versus temperature (thermostat, ECM and defrost sensors; maker sensor tables as primary sources; no invented values).
-7. Low voltage cable types and ratings: CM, CL2, plenum and riser (cluster with PoE and T568 pages; cable maker datasheets and NEC article 725/800 wording from a primary source).
-8. Mini split basics: what the indoor and outdoor wiring terminals mean (only if a maker installation manual is reachable; otherwise replace with a thermostat staging how-to).
+1. Fire alarm end-of-line resistor and open circuit troubleshooting (extends the ground fault and NAC guides; panel manuals as sources).
+2. Heat pump reversing valve test (extends the heat pump cold air guide; maker manuals as sources).
+3. Furnace gas valve test, 24 V and coil resistance (follows the manifold pressure and ignition guides; furnace manuals as sources).
+4. EPA 608 Type II practice quiz (copy the structure of src/quizzes/epa-608-core-practice.html; 40 CFR 82 as source).
+5. NTC thermistor and temperature sensor check, resistance versus temperature (thermostat, ECM and defrost sensors; maker sensor tables as primary sources; no invented values).
+6. Low voltage cable types and ratings: CM, CL2, plenum and riser (cluster with PoE and T568 pages; cable maker datasheets and NEC article 725/800 wording from a primary source).
+7. Mini split basics: what the indoor and outdoor wiring terminals mean (only if a maker installation manual is reachable; otherwise replace with a thermostat staging how-to).
 
 Dropped: Lennox furnace fault codes (no Lennox manual reachable in four runs; re-add only with a primary source).
 
@@ -102,3 +101,4 @@ Newest last. One line each: date, worker, what was done.
 - 2026-12-16, product maker: made the heat pump commissioning record (src/pro/heat-pump-commissioning-record.html, 3 Letter pages, added to the Pro Pack index); not in sitemap, no inbound links, links 200. Left out every target and limit.
 - 2026-12-17, builder: added furnace inducer motor and hot surface igniter test guide (src/guides/how-to-test-a-furnace-inducer-and-igniter.html), linked from furnace-will-not-ignite. Goodman and ACHR/Norton igniter ranges differ by part and both are shown. No Gumroad link yet.
 - 2026-12-17, builder: added refrigerant leak check and standing vacuum test guide (src/guides/refrigerant-leak-check-and-vacuum-test.html), linked from the AC-not-cooling guide. Trane, Lennox and trade hold times differ and are all shown. No Gumroad link yet.
+- 2026-12-17, builder: added 4 to 20 mA loop scaling calculator (src/loop-4-20ma-scaling.html, js/loop-4-20ma.js), linked from the Ohm's law calculator. Formula is linear from the definition; AutomationDirect voltage list had an error, page uses Ohm's law values. No Gumroad link yet.

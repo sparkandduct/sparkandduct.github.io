@@ -1,0 +1,77 @@
+<!--
+title: 4 to 20 mA loop scaling calculator
+head_title: 4 to 20 mA scaling calculator: mA to engineering units and back | Spark & Duct
+description: Convert a 4 to 20 mA reading to pressure, temperature, level or any range, or find the milliamps to expect for a process value. Shows percent of range and the 1 to 5 V reading across a 250 ohm resistor, with the 4 mA check.
+section: calculators
+summary: Convert a 4 to 20 mA reading into pressure, temperature or level for the transmitter's range, and back.
+order: 10
+scripts: /js/common.js /js/loop-4-20ma.js
+-->
+    <h1>4 to 20 mA loop scaling calculator</h1>
+    <p class="lede">Enter the transmitter's range (the process value at 4 mA and at 20 mA) and either the milliamps you read or the process value you expect. The calculator gives the other, plus percent of range and the voltage across a 250 &ohm; resistor.</p>
+    <p><strong>Quick answer:</strong> 4 mA is the bottom of the range and 20 mA is the top, so the span is 16 mA. A 0 to 100 psi transmitter at 12 mA reads 50 psi. A reading of 0 mA is not 0%: it means an open loop.</p>
+
+    <section class="card" id="calc">
+      <div class="grid">
+        <label>Calculate
+          <select id="mode">
+            <option value="ma" selected>Process value from loop current</option>
+            <option value="value">Loop current from process value</option>
+          </select>
+        </label>
+        <label>Value at 4 mA (bottom of range)
+          <input id="lo" type="number" step="any" value="0" inputmode="decimal">
+        </label>
+        <label>Value at 20 mA (top of range)
+          <input id="hi" type="number" step="any" value="100" inputmode="decimal">
+        </label>
+        <label id="inputLabel">Loop current (mA)
+          <input id="input" type="number" step="any" value="12" inputmode="decimal">
+        </label>
+      </div>
+    </section>
+
+    <section class="card" aria-live="polite">
+      <h2>Result</h2>
+      <dl class="results">
+        <div><dt>Process value</dt><dd id="outValue"></dd></div>
+        <div><dt>Percent of range</dt><dd id="outPct"></dd></div>
+        <div><dt>Loop current</dt><dd id="outMa"></dd></div>
+        <div><dt>Across a 250 &ohm; resistor</dt><dd id="outVolts"></dd></div>
+      </dl>
+      <p id="status" class="status"></p>
+    </section>
+
+    {{ad}}
+
+    <section class="card note">
+      <h2>How it is worked out</h2>
+      <p><code>value = low + (mA &minus; 4) &divide; 16 &times; (high &minus; low)</code></p>
+      <p><code>mA = 4 + (value &minus; low) &divide; (high &minus; low) &times; 16</code></p>
+      <p>The signal is linear: 4 mA is 0% of range and 20 mA is 100%. The checkpoints are 8 mA = 25%, 12 mA = 50% and 16 mA = 75%. A 250 &ohm; resistor in the loop turns the current into 1 to 5 V by Ohm's law, <code>V = I &times; R</code>, so 4 mA gives 1 V, 12 mA gives 3 V and 20 mA gives 5 V. A reverse-acting range works too: put the larger number in the 4 mA box.</p>
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th>Loop current</th><th>% of range</th><th>Across 250 &ohm;</th></tr></thead>
+          <tbody>
+            <tr><td>4 mA</td><td>0%</td><td>1.00 V</td></tr>
+            <tr><td>8 mA</td><td>25%</td><td>2.00 V</td></tr>
+            <tr><td>12 mA</td><td>50%</td><td>3.00 V</td></tr>
+            <tr><td>16 mA</td><td>75%</td><td>4.00 V</td></tr>
+            <tr><td>20 mA</td><td>100%</td><td>5.00 V</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>Worked example:</strong> a pressure transmitter is ranged 0 to 150 psi. The meter reads 9.6 mA. <code>(9.6 &minus; 4) &divide; 16 = 0.35</code>, and <code>0.35 &times; 150 = 52.5 psi</code>, which is 35% of range. Across a 250 &ohm; resistor that is <code>0.0096 &times; 250 = 2.40 V</code>. Going the other way, a tank level range of 2 to 12 ft that is 7 ft deep sends <code>4 + (7 &minus; 2) &divide; 10 &times; 16 = 12 mA</code>.</p>
+      <p><strong>Field tip: the 4 mA check.</strong> Put the meter in series with the loop, or read the voltage across a 250 &ohm; resistor, with the process at the bottom of its range. You should see 4 mA (1 V). That is the live zero: it keeps the transmitter powered and lets you tell a true 0% from a failure. 0 mA means an open loop, a wire that is disconnected or broken. A loop that sits at 4 mA while the process moves points to the transmitter or its range setting, not the wiring.</p>
+      <p><strong>Field tip: do not trust a printed voltage table.</strong> Scaling the 250 &ohm; voltages as a straight 1.25 V per 25% is a common error. The correct readings are 2 V at 25%, 3 V at 50% and 4 V at 75%, as in the table above.</p>
+      <p>Loops are typically powered at 24 V DC, and a two-wire transmitter carries power and signal on the same pair. To check wire runs, use the <a href="/voltage-drop.html">voltage drop calculator</a>. For the formula behind the 1 to 5 V reading, see the <a href="/ohms-law.html">Ohm's law calculator</a>. For meter choice and settings, see the <a href="/guides/multimeter-buying-guide.html">multimeter guide</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://control.com/textbook/analog-electronic-instrumentation/4-to-20-ma-analog-current-signals/">Control.com textbook: 4 to 20 mA analog current signals</a>: 4 mA = 0% and 20 mA = 100%, the live zero, the 250 &ohm; resistor and 1 to 5 V range.</li>
+        <li><a href="https://library.automationdirect.com/4-20ma-analog-transmitter-troubleshooting/">AutomationDirect: 4-20 mA analog transmitter troubleshooting</a>: 0 mA as an open loop, series or clamp-on current check, 250 &ohm; voltage check, 24 V DC loop supply. Its printed voltage list for 25% and 50% does not match Ohm's law; the table above uses the calculated values.</li>
+      </ul>
+      <p>The scaling formula is linear interpolation from these definitions. Checking it against ISA-50.1 or IEC 60381-1 was not possible here. Last checked: December 2026</p>
+    </section>
