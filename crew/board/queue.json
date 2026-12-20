@@ -1,15 +1,15 @@
 [
  {
   "rank": 1,
-  "item": "Refrigerant leak check and micron vacuum test"
- },
- {
-  "rank": 2,
   "item": "Fire alarm end-of-line resistor troubleshooting"
  },
  {
+  "rank": 2,
+  "item": "Heat pump reversing valve test"
+ },
+ {
   "rank": 3,
-  "item": "Furnace inducer motor and hot surface igniter test"
+  "item": "Furnace gas valve test"
  },
  {
   "rank": 4,
@@ -17,10 +17,10 @@
  },
  {
   "rank": 5,
-  "item": "Motor full-load current reference"
+  "item": "NTC thermistor and sensor check"
  },
  {
   "rank": 6,
-  "item": "Heat pump reversing valve test"
+  "item": "Low voltage cable types and ratings"
  }
 ]

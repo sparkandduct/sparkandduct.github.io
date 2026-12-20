@@ -1,5 +1,23 @@
 [
  {
+  "added": "2026-12-17",
+  "title": "4 to 20 mA loop scaling calculator",
+  "kind": "Calculator",
+  "url": "https://sparkandduct.github.io/loop-4-20ma-scaling.html"
+ },
+ {
+  "added": "2026-12-17",
+  "title": "Refrigerant leak check and standing vacuum test",
+  "kind": "Guide",
+  "url": "https://sparkandduct.github.io/guides/refrigerant-leak-check-and-vacuum-test.html"
+ },
+ {
+  "added": "2026-12-17",
+  "title": "How to test a furnace inducer and igniter",
+  "kind": "Guide",
+  "url": "https://sparkandduct.github.io/guides/how-to-test-a-furnace-inducer-and-igniter.html"
+ },
+ {
   "added": "2026-12-10",
   "title": "Gas furnace manifold pressure check",
   "kind": "Guide",
@@ -52,23 +70,5 @@
   "title": "How to test a contactor and relay",
   "kind": "Guide",
   "url": "https://sparkandduct.github.io/guides/how-to-test-a-contactor-and-relay.html"
- },
- {
-  "added": "2026-11-19",
-  "title": "How to test a furnace pressure switch",
-  "kind": "Guide",
-  "url": "https://sparkandduct.github.io/guides/how-to-test-a-furnace-pressure-switch.html"
- },
- {
-  "added": "2026-11-19",
-  "title": "How to measure total external static pressure",
-  "kind": "Guide",
-  "url": "https://sparkandduct.github.io/guides/how-to-measure-total-external-static-pressure.html"
- },
- {
-  "added": "2026-11-19",
-  "title": "Ethernet T568A and T568B pinout reference",
-  "kind": "Reference",
-  "url": "https://sparkandduct.github.io/reference/ethernet-t568a-t568b-pinout.html"
  }
 ]
