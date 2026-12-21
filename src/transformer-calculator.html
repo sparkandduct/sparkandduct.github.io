@@ -1,14 +1,14 @@
 <!--
 title: Transformer current calculator
-head_title: Transformer full-load current calculator, VA and kVA | Spark & Duct
-description: Transformer calculator for single-phase and three-phase units. Enter VA or kVA and the primary and secondary voltages to get full-load amps on each side.
+head_title: Transformer amps calculator: VA or kVA to full-load amps | Spark & Duct
+description: Find a transformer's full-load amps on both sides from its VA or kVA rating, single-phase or three-phase. Includes a 24 V control transformer example and the formulas.
 section: calculators
 summary: Full-load amps on each side from VA or kVA, single-phase or three-phase.
 order: 6
 scripts: /js/common.js /js/transformer.js
 -->
     <h1>Transformer current calculator</h1>
-    <p class="lede">Full-load amps on the primary and secondary, from a 40 VA control transformer to a building transformer.</p>
+    <p class="lede">Amps = VA &divide; volts (single-phase). Enter the nameplate rating and both voltages to get full-load amps on the primary and secondary, from a 40 VA control transformer to a building transformer.</p>
 
     <section class="card" id="calc">
       <div class="grid">
@@ -53,5 +53,21 @@ scripts: /js/common.js /js/transformer.js
       <p>Three-phase: <code>amps = VA &divide; (1.732 &times; line-to-line volts)</code></p>
       <p>A 40 VA, 24 V control transformer can supply 40 &divide; 24 = 1.67 A. Add up the VA of every relay, contactor coil, thermostat and accessory on it; if the total is over the rating, the transformer runs hot and the voltage sags. For the full method, see <a href="/guides/how-to-size-a-control-transformer.html">how to size a 24 V control transformer</a>.</p>
       <p>A 75 kVA three-phase transformer at 480 V to 208 V carries 90.2 A on the primary and 208.2 A on the secondary at full load.</p>
-      <p>These are full-load currents only. Overcurrent protection and conductor sizes for transformers are set by the electrical code, which allows percentages above full-load current that depend on the transformer and where the protection is placed.</p>
+      <p>These are full-load currents only. Overcurrent protection and conductor sizes for transformers are set by the electrical code (NEC Article 450 covers transformers), which allows percentages above full-load current that depend on the transformer and where the protection is placed. Read the edition your jurisdiction has adopted.</p>
+    </section>
+
+    <section class="card note">
+      <h2>Field tip: check the load, not just the nameplate</h2>
+      <p>A 40 VA, 120 V to 24 V transformer draws 40 &divide; 120 = 0.33 A on the primary and can supply 1.67 A on the secondary. If a clamp meter on the 24 V side reads near 1.67 A, the transformer is at its limit. A secondary that reads about half the expected voltage with a normal load can mean a shorted wire or a blown fuse rather than a bad transformer. Walk through it in <a href="/guides/thermostat-no-24-volts-r-to-c.html">thermostat has no 24 volts, R to C</a>.</p>
+      <p>Related: <a href="/ohms-law.html">Ohm's law calculator</a> for the coil resistance of a load, <a href="/three-phase-power.html">three-phase power calculator</a> for kW and kVA, and <a href="/voltage-drop.html">voltage drop calculator</a> for long runs.</p>
+    </section>
+
+    <section class="card">
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.electricityforum.com/iep/power-quality/3-phase-power-formula">Electricity Forum: three-phase power formula</a>: the 1.732 (square root of 3) factor for balanced three-phase loads.</li>
+        <li><a href="https://www.achrnews.com/articles/136760-btu-buddy-180-low-voltage-circuit-problems">ACHR News: low voltage circuit problems</a>: 40 VA &divide; 24 V = 1.67 A.</li>
+        <li><a href="https://cdn.shopify.com/s/files/1/0785/1494/6352/files/GMVM97_GCVM97_service_manual.pdf">Goodman GMVM97/GCVM97 service manual</a>: 40 VA control transformer and the 24 VAC check.</li>
+      </ul>
+      <p>The amps formula is the definition of VA for single-phase and balanced three-phase loads. Examples were recomputed by hand (75,000 &divide; (1.732 &times; 480) = 90.2 A). Last checked: December 2026</p>
     </section>
