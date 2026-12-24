@@ -1,0 +1,96 @@
+<!--
+title: Fire alarm end-of-line resistor and open circuit trouble
+description: Find a fire alarm zone or NAC open circuit trouble: what the end-of-line resistor does, how to read it with a meter at the panel, and how to halve the circuit to the break. Fire-Lite MS-2 figures included.
+section: guides
+group: troubleshooting
+order: 3
+summary: What the end-of-line resistor does, the meter check at the panel, and how to find an open circuit trouble.
+-->
+    <article class="prose">
+      <h1>Fire alarm end-of-line resistor and open circuit trouble</h1>
+      <p class="lede">On a conventional (Class B) circuit the panel sends a small current down the wire pair and the end-of-line resistor (EOL) at the last device sends it back. If the wire breaks anywhere, the current stops and the panel shows a trouble. To check it, lift the circuit at the panel and read across the pair: a good circuit reads close to the EOL value, and a broken one reads open.</p>
+
+      <div class="callout"><p>Tell the monitoring company and the building contact, and put the system on test, before you lift anything. A lifted circuit is unprotected until it is back on.</p></div>
+
+      <h2>What the EOL does</h2>
+      <p>A conventional panel cannot see a broken wire by itself. The EOL is a fixed resistor across the pair at the far end of the run, and the panel watches the small steady current through it. Devices on an initiating circuit (pull stations, heat detectors, smoke detectors) are wired across the pair, so a break leaves everything past it unable to signal. The panel treats the loss of that current as a trouble. A notification appliance circuit (NAC) works the same way, with polarized horns and strobes and an EOL after the last one.</p>
+      <p>The EOL goes at the end of the run, in the last device's terminals or its own box, never at the panel. An EOL at the panel hides every break in the field wiring.</p>
+
+      <h2>Step 1: Read what the panel says</h2>
+      <p>Note which circuit is in trouble and what the panel calls it. On the Fire-Lite MS-2 and MS-4, a yellow zone trouble LED blinks for an initiating zone and a separate NAC fault LED blinks for a notification circuit. The panel supervises these circuits for opens, shorts and ground faults, so a zone trouble can also be a short or a ground fault. Do the meter check in step 2 to tell which.</p>
+
+      <h2>Step 2: Meter the circuit at the panel</h2>
+      <ol>
+        <li>Disconnect the circuit's field wires from the panel terminals. Use a resistance range.</li>
+        <li>Read across the pair. Compare to the EOL value the panel maker specifies.</li>
+      </ol>
+      <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>Reading with the circuit lifted</th><th>Means</th></tr></thead>
+        <tbody>
+          <tr><td>About the EOL value (4.7 kilohms on a Fire-Lite MS-2)</td><td>The loop is complete and the EOL is in place. Look elsewhere (ground fault, a device, the panel).</td></tr>
+          <tr><td>Open (OL)</td><td>A break, or no EOL fitted. Go to step 3.</td></tr>
+          <tr><td>Near zero</td><td>A short between the conductors, or a device shorted. Halve the circuit as in step 3, looking for the low reading.</td></tr>
+          <tr><td>Some other value</td><td>Wrong EOL, a resistor in the wrong place, or a damaged device. A second resistor in parallel drops the reading.</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Read a NAC both ways. Polarized horns and strobes have a diode in them, so the reading changes when you swap the meter leads. With the leads in the panel's standby direction the diodes block and the meter sees the EOL. With the leads reversed the diodes can conduct and the reading falls below the EOL value. Use the reading that shows the EOL. This is general practice, not from a manual.</p>
+
+      <h2>Step 3: Halve the circuit to the break</h2>
+      <ol>
+        <li>Go to a device near the middle of the run and separate the pair there.</li>
+        <li>Fit a spare EOL of the same value across the panel-side pair at that point, and read at the panel. About the EOL value means the cable from the panel to the middle is good, so the break is in the far half. Open means the break is in the near half.</li>
+        <li>Move the spare EOL to the middle of the bad half and repeat until you have one cable section or one device. Take the spare out before you restore the circuit.</li>
+      </ol>
+      <figure class="diagram">
+        <svg viewBox="0 0 360 120" role="img" aria-label="A circuit from the panel through three devices to an end-of-line resistor. A break between the second and third device means the panel sees an open, and the third device and the resistor are cut off.">
+          <rect class="d-box" x="6" y="38" width="44" height="32" rx="4"/>
+          <text class="d-small" x="28" y="58" text-anchor="middle">Panel</text>
+          <path class="d-line" d="M50 54H214"/>
+          <path class="d-line" d="M236 54H318"/>
+          <rect class="d-box" x="84" y="46" width="16" height="16"/>
+          <rect class="d-box" x="144" y="46" width="16" height="16"/>
+          <rect class="d-box" x="254" y="46" width="16" height="16"/>
+          <rect class="d-accent" x="318" y="44" width="30" height="20"/>
+          <text class="d-small" x="333" y="82" text-anchor="middle">EOL</text>
+          <path class="d-dash" d="M225 28V80"/>
+          <text class="d-text d-strong" x="225" y="20" text-anchor="middle">Break</text>
+          <text class="d-small" x="110" y="104" text-anchor="middle">Panel side reads open</text>
+          <text class="d-small" x="280" y="104" text-anchor="middle">Cut off</text>
+        </svg>
+        <figcaption>One break leaves every device past it unmonitored. The panel shows a trouble.</figcaption>
+      </figure>
+      <p><strong>Worked example.</strong> A zone with 12 detectors shows a trouble and reads open at the panel. Separate the pair at detector 6 and fit a spare 4.7 kilohm EOL on the panel side. The panel reads open, so the break is in detectors 1 to 6. Move the spare to detector 3: it reads 4.7 kilohms, so the break is between 3 and 6. At detector 4 it still reads 4.7 kilohms. At detector 5 it reads open, so the loose wire is between detectors 4 and 5. That took four stops. Checking all 12 one by one could take twelve.</p>
+      <p><strong>Field tip.</strong> Check that the EOL is in the last device before you pull anything apart. It is the quickest fix: a missing or loose EOL gives the same open reading as a cut cable, and it is often left out when a device is replaced.</p>
+
+      <h2>Where open circuits usually are</h2>
+      <ul>
+        <li>A wire loose or backed out of a device terminal, especially on a push-in terminal.</li>
+        <li>A device pulled out of its base, which opens the pair on some bases.</li>
+        <li>A wire nut or splice that was never made up, or has come apart in a junction box.</li>
+        <li>An EOL removed, lost during device replacement, or left out of the last device.</li>
+        <li>Cable cut or nicked by other trades after the ceiling work.</li>
+        <li>A device removed and not replaced, with the wires left capped.</li>
+      </ul>
+
+      <h2>Unused circuits and EOL value</h2>
+      <p>An unused conventional circuit still needs an EOL (called a dummy load in the Fire-Lite manual), or the panel reports a trouble on it. The EOL value is set by the panel maker and the compatible devices, not by the code. The MS-2 and MS-4 use a 4.7 kilohm, 1/2 watt resistor for both zones and NACs, but other panels use other values, so read the label in the panel or the manual before you fit one. Do not assume 4.7 kilohms.</p>
+
+      <h2>Related pages</h2>
+      <ul>
+        <li><a href="/guides/fire-alarm-ground-fault.html">How to find a ground fault on a fire alarm panel</a>, which uses the same halving method.</li>
+        <li><a href="/guides/nac-voltage-drop.html">Notification circuit voltage drop</a>, for a circuit that works but is weak at the far end.</li>
+        <li><a href="/guides/how-to-size-a-fire-alarm-battery.html">How to size a fire alarm battery</a></li>
+        <li><a href="/reference/glossary.html#eol">Glossary: end-of-line resistor</a></li>
+      </ul>
+
+      <h2>Sources</h2>
+      <ul>
+        <li>Fire-Lite MS-2 and MS-4 manual, PN 51512:E, sections on input and output circuits and trouble response: 4.7 kilohm, 1/2 watt EOL for IDCs and NACs, 100 ohm maximum loop resistance on IDCs, circuits supervised for opens, shorts and ground faults, trouble LEDs. <a href="https://www.brooksequipment.com/files/51512.pdf">Fire-Lite 51512 manual (copy hosted by a distributor)</a>. A different diagram in the same manual names a different part number for the unused-circuit resistor, so confirm the part before ordering.</li>
+        <li>Michigan State University Biosystems and Agricultural Engineering, Electrical Tech Note 291, fire alarm circuits: the EOL completes the supervisory circuit on a Class B circuit and any break gives a trouble signal. <a href="https://www.maec.msu.edu/application/files/2317/8785/4712/Tech_Note_291_Fire_Alarm_Circuits.pdf">Tech Note 291</a>.</li>
+        <li>NFPA 72, National Fire Alarm and Signaling Code, covers circuit supervision; read the edition your jurisdiction has adopted. <a href="https://www.nfpa.org/codes-and-standards/nfpa-72-standard-development/72">NFPA 72</a>.</li>
+        <li>The meter readings table (including the near-zero short reading and the NAC lead swap), the EOL placement advice and the halving steps are general service practice, not taken from a manual. How a given panel reports a short differs, so check the panel's manual.</li>
+      </ul>
+      <p>Last checked: December 2026</p>
+    </article>
