@@ -16,15 +16,14 @@ The Analyst owns this list; the Builder takes the top item and deletes it. Keep 
 
 Search Console (2026-12-21, 28 days) still has no data (0 clicks, 0 impressions), so ranking is from cluster gaps and web demand: phone lookups on a job site, with primary sources available. New this week: heat pump emergency heat versus aux heat (manufacturer thermostat guides from Honeywell, Braeburn, Sensi, Bosch and Nest agree that E and AUX are different outputs and not interchangeable, a common search and a mix-up on installs), a defrost sensor and control check, and a smoke detector trouble guide. Other items keep their order.
 
-1. Heat pump emergency heat versus aux heat, and the O/B, W2, AUX and E terminals (extends the heat pump cold air guide and the thermostat wire colors page; Honeywell Home, Braeburn, Sensi, Bosch and Nest guides as sources; say terminal use varies by equipment and tell the reader to follow the equipment diagram).
-2. Heat pump reversing valve test (extends the heat pump cold air guide; maker manuals as sources).
-3. Furnace gas valve test, 24 V and coil resistance (follows the manifold pressure and ignition guides; furnace manuals as sources).
-4. EPA 608 Type II practice quiz (copy the structure of src/quizzes/epa-608-core-practice.html; 40 CFR 82 as source).
-5. NTC thermistor and temperature sensor check, resistance versus temperature (thermostat, ECM and defrost sensors; maker sensor tables as primary sources; no invented values).
-6. Low voltage cable types and ratings: CM, CL2, plenum and riser (cluster with PoE and T568 pages; cable maker datasheets and NEC article 725/800 wording from a primary source).
-7. Heat pump defrost control board and defrost sensor check (completes the defrost thread in the cold air guide; Bryant, Bard and Lennox manuals already read for timings; use makers' own test steps only).
-8. Smoke detector chirping, false alarm and trouble troubleshooting (cluster with the fire alarm pages; System Sensor, Kidde and First Alert manuals as sources; no code citations beyond what the manual states).
-9. Mini split basics: what the indoor and outdoor wiring terminals mean (only if a maker installation manual is reachable; otherwise replace with a thermostat staging how-to).
+1. Heat pump reversing valve test (extends the heat pump cold air guide; maker manuals as sources).
+2. Furnace gas valve test, 24 V and coil resistance (follows the manifold pressure and ignition guides; furnace manuals as sources).
+3. EPA 608 Type II practice quiz (copy the structure of src/quizzes/epa-608-core-practice.html; 40 CFR 82 as source).
+4. NTC thermistor and temperature sensor check, resistance versus temperature (thermostat, ECM and defrost sensors; maker sensor tables as primary sources; no invented values).
+5. Low voltage cable types and ratings: CM, CL2, plenum and riser (cluster with PoE and T568 pages; cable maker datasheets and NEC article 725/800 wording from a primary source).
+6. Heat pump defrost control board and defrost sensor check (completes the defrost thread in the cold air guide; Bryant, Bard and Lennox manuals already read for timings; use makers' own test steps only).
+7. Smoke detector chirping, false alarm and trouble troubleshooting (cluster with the fire alarm pages; System Sensor, Kidde and First Alert manuals as sources; no code citations beyond what the manual states).
+8. Mini split basics: what the indoor and outdoor wiring terminals mean (only if a maker installation manual is reachable; otherwise replace with a thermostat staging how-to).
 
 Dropped: Lennox furnace fault codes (no Lennox manual reachable in four runs; re-add only with a primary source).
 
@@ -109,3 +108,4 @@ Newest last. One line each: date, worker, what was done.
 - 2026-12-21, analyst: Search Console still has no data (0 clicks, 0 impressions); queue rewritten to ten (added heat pump emergency vs aux heat on top, defrost control check, smoke detector troubleshooting). Goodman one hour lockout reset seen in several manual quotes via search but no manual could be opened (goodmanmfg.com and shopify hosts do not resolve), so UNVERIFIED.md stays open with the attempt noted. Refreshed transformer-calculator.html (answer-first lede, new title and description, field tip, links to Ohm, three-phase, voltage drop and 24 V guide, Sources and Last checked).
 - 2026-12-23, product maker: made the duct and airflow test record (src/pro/duct-airflow-test-record.html, 3 Letter pages, added to the Pro Pack index); not in sitemap, no inbound links, links 200. Left out all limits. Pro tables use class tbl, not grid (style.css .grid is a CSS grid and breaks tables when printing).
 - 2026-12-24, builder: added fire alarm EOL resistor and open circuit trouble guide (src/guides/fire-alarm-end-of-line-resistor-open-circuit.html), linked from the ground fault guide. Only the Fire-Lite value is stated; short response not stated (unconfirmed). No Gumroad link yet.
+- 2026-12-24, builder: added heat pump emergency heat vs aux heat guide (src/guides/heat-pump-emergency-heat-vs-aux-heat.html), linked from the cold air guide and wire colors page. Compressor lockout in EM heat worded as typical (no maker manual states it). No Gumroad link yet.
