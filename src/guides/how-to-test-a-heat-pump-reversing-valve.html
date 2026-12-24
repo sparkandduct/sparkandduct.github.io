@@ -1,0 +1,89 @@
+<!--
+title: How to test a heat pump reversing valve
+description: Test a heat pump reversing valve in order: O/B wiring and 24 V at the coil, coil resistance, the mode-change click and line temperatures, then the temperature difference across the valve. Trade-source limits, with what each result means.
+section: guides
+group: how-to
+order: 16
+summary: Check the O/B call, the coil, the click and the line temperatures before you blame the valve.
+-->
+    <article class="prose">
+      <h1>How to test a heat pump reversing valve</h1>
+      <p class="lede">Most "bad reversing valves" are a missing 24 V call, a bad coil or a wrong O/B setting. Test in this order: the thermostat call, voltage at the coil, coil resistance, then the click and the line temperatures when you change modes. Only then compare line temperatures across the valve. A difference of more than 3 to 5&deg;F with the other causes ruled out means the valve is leaking by.</p>
+
+      <div class="callout"><p>Turn the power off before you disconnect wires or pull a coil. Do not energize a solenoid coil that is off its valve stem, because it can burn out. Replacing the valve itself means recovering the refrigerant and brazing, so confirm the diagnosis first.</p></div>
+
+      <h2>How the valve works, in short</h2>
+      <p>The valve has four ports. The compressor discharge port is always hot and the suction port is always cold. The other two go to the indoor and outdoor coils and swap between hot and cold when the valve shifts. A small solenoid pilot valve on the body uses the system's own pressure difference to slide the main valve, so the valve needs the compressor running to shift. Port letters differ by maker, so trace the pipes or follow the equipment diagram.</p>
+      <figure class="diagram">
+        <svg viewBox="0 0 360 150" role="img" aria-label="A reversing valve body with four connections. Top: compressor discharge, always hot, and the indoor coil. Bottom: compressor suction, always cold, and the outdoor coil. The two coil connections swap between hot and cold when the valve shifts.">
+          <rect class="d-box" x="90" y="52" width="180" height="44" rx="4"/>
+          <text class="d-text d-strong" x="180" y="78" text-anchor="middle">Reversing valve</text>
+          <path class="d-line" d="M120 52V32"/>
+          <path class="d-line" d="M240 52V32"/>
+          <path class="d-line" d="M120 96V116"/>
+          <path class="d-line" d="M240 96V116"/>
+          <text class="d-small" x="120" y="24" text-anchor="middle">Discharge (hot)</text>
+          <text class="d-small" x="240" y="24" text-anchor="middle">Indoor coil</text>
+          <text class="d-small" x="120" y="132" text-anchor="middle">Suction (cold)</text>
+          <text class="d-small" x="240" y="132" text-anchor="middle">Outdoor coil</text>
+        </svg>
+        <figcaption>Discharge and suction stay put. The two coil ports swap hot and cold when the valve shifts. Real valves put the ports in a different layout; this shows only what each one carries.</figcaption>
+      </figure>
+
+      <h2>Step 1: Is the thermostat calling for it?</h2>
+      <ol>
+        <li>Check the thermostat's O/B setting matches the equipment. O energizes in cooling, B energizes in heating. Most systems energize the valve in cooling; some, such as certain Ruud and Rheem heat pumps, energize it in heating.</li>
+        <li>With the thermostat calling for the mode that energizes the valve, read 24 V AC between the O/B wire at the outdoor unit and C.</li>
+        <li>No voltage points to wiring, the thermostat or a defrost board. Fix that first.</li>
+      </ol>
+
+      <h2>Step 2: Voltage and resistance at the coil</h2>
+      <ol>
+        <li>With the valve called on, read at the coil leads. Solenoids are typically 24 V AC, and some are 240 V AC. Check the coil's label.</li>
+        <li>Full voltage and no magnetic pull or click means the coil is bad. A screwdriver tip held near a good, energized coil is pulled toward it.</li>
+        <li>Power off, disconnect the coil wires and read ohms across the coil. OL means the winding is open, so replace the coil. Compare any other reading to the maker's spec for that coil. No generic limit is given here because none was found from a maker.</li>
+      </ol>
+
+      <h2>Step 3: Change modes and watch the lines</h2>
+      <ol>
+        <li>Run heating for about 5 minutes, then switch to cooling. The thermostat may delay the change.</li>
+        <li>Listen for a sharp click. Feel the coil ports: the indoor port should go from hot to cold and the outdoor port from cold to hot. Discharge and suction should stay hot and cold.</li>
+        <li>Switch back and repeat. A delayed click or a grinding sound points to a mechanical problem in the valve.</li>
+      </ol>
+      <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>What you see</th><th>Likely cause</th></tr></thead>
+        <tbody>
+          <tr><td>No 24 V at the coil on a call</td><td>Thermostat, O/B setting, wiring or defrost board</td></tr>
+          <tr><td>24 V present, coil reads OL, no click</td><td>Open coil: replace the coil</td></tr>
+          <tr><td>24 V present, coil good, ports do not change</td><td>Valve stuck, or too little pressure difference to shift it. Check charge and compressor.</td></tr>
+          <tr><td>Valve shifts, but capacity is low and line temps are close together</td><td>Valve leaking by, or a weak compressor. Go to step 4.</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h2>Step 4: Temperature difference across the valve</h2>
+      <ol>
+        <li>Let the unit run so the lines are steady, with charge and airflow already checked.</li>
+        <li>Clamp thermometers on the copper on the two hot lines, then on the two cold lines, a few inches from the valve body so it does not skew the reading. Compare hot to hot and cold to cold.</li>
+        <li>HVAC School gives 3 to 5&deg;F as acceptable. More than 5&deg;F, with everything else clean, points to a valve bleeding across. Treat the result as a lead, not a verdict: a damaged compressor heats the discharge line and can fake it.</li>
+      </ol>
+      <p><strong>Worked example.</strong> In heating, the suction line at the compressor reads 41&deg;F and the cold line at the valve's coil port reads 49&deg;F. The difference is 8&deg;F, more than 5&deg;F, so the valve is probably leaking hot gas into the suction side. Before you order a valve, confirm the charge and compressor are good.</p>
+      <p><strong>Field tip.</strong> A valve that is stuck midway can sometimes be freed by a gentle tap on the body while a mode change is called, but trade sources agree it tends to stick again. Treat a tap as a way to confirm the diagnosis, not a repair.</p>
+
+      <h2>Related pages</h2>
+      <ul>
+        <li><a href="/guides/heat-pump-blowing-cold-air.html">Heat pump blowing cold air in heating mode</a>, for defrost and the other causes to rule out.</li>
+        <li><a href="/guides/heat-pump-emergency-heat-vs-aux-heat.html">Heat pump emergency heat vs aux heat</a>, including the O/B terminal.</li>
+        <li><a href="/superheat-subcooling.html">Superheat and subcooling calculator</a>, to check the charge first.</li>
+        <li><a href="/guides/how-to-test-a-contactor-and-relay.html">How to test a contactor and relay</a>, for the 24 V coil tests.</li>
+      </ul>
+
+      <h2>Sources</h2>
+      <ul>
+        <li>HVAC School, Diagnosing a Reversing Valve: the order of checks, O/B wire test, the 3 to 5&deg;F and 5&deg;F temperature difference limits, the compressor warning and which brands energize in heat. <a href="https://www.hvacrschool.com/diagnosing-a-reversing-valve/">hvacrschool.com</a>.</li>
+        <li>ACHR News, Troubleshooting Heat Pumps Stuck in One Mode: coil voltage, OL on an open coil, the click test, the 5-minute mode-change test and port behavior. <a href="https://www.achrnews.com/articles/165729-troubleshooting-heat-pumps-stuck-in-one-mode">achrnews.com</a>.</li>
+        <li>No valve maker's or equipment maker's manual was read for this page. Take coil resistance, pressure and temperature limits from the service literature for your unit. The screwdriver check and the tap tip are general practice.</li>
+      </ul>
+      <p>Last checked: December 2026</p>
+    </article>
